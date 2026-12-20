@@ -1,0 +1,92 @@
+[
+  {
+    "ID": 11,
+    "Ref": "Antelius2011OE",
+    "Topology": "SOI Surface Grating Coupler (70nm etch)",
+    "Metric": "Upward eta",
+    "Val_OS": 0.4066094678088527,
+    "T_OS_dev_s": 7.7551573337987065,
+    "T_OS_total_s": 13.930250613950193
+  },
+  {
+    "ID": 12,
+    "Ref": "Roelkens2006OE",
+    "Topology": "Poly-Si Overlay Grating Coupler (150nm)",
+    "Metric": "Upward eta",
+    "Val_OS": 0.44925515318848075,
+    "T_OS_dev_s": 8.52125621913001,
+    "T_OS_total_s": 14.833578262943774
+  },
+  {
+    "ID": 13,
+    "Ref": "Tseng2007OE",
+    "Topology": "2x2 MMI Coupler (4.0x24.0 um)",
+    "Metric": "Total T",
+    "Val_OS": 0.4000558112364209,
+    "T_OS_dev_s": 15.28953416692093,
+    "T_OS_total_s": 24.29425157001242
+  },
+  {
+    "ID": 14,
+    "Ref": "MaeseNovo2013OE",
+    "Topology": "1x2 Symmetric MMI Splitter (4.0x12.8 um)",
+    "Metric": "Total T",
+    "Val_OS": 0.6940055496937614,
+    "T_OS_dev_s": 11.740437228232622,
+    "T_OS_total_s": 18.148445757105947
+  },
+  {
+    "ID": 15,
+    "Ref": "Wang2015OE",
+    "Topology": "Sidewall Bragg Grating (35 per.)",
+    "Metric": "Bragg lambda_B (um)",
+    "Val_OS": 1.55,
+    "T_OS_dev_s": 7.340048857964575,
+    "T_OS_total_s": 13.278086740057915
+  },
+  {
+    "ID": 16,
+    "Ref": "Bock2010OE",
+    "Topology": "SWG Periodic Waveguide (250nm pitch)",
+    "Metric": "Trans. T @ 1.55um",
+    "Val_OS": 0.8581908431760061,
+    "T_OS_dev_s": 4.565826524049044,
+    "T_OS_total_s": 9.135504628065974
+  },
+  {
+    "ID": 17,
+    "Ref": "Bogaerts2012",
+    "Topology": "SOI All-Pass Microring (R=5.0 um)",
+    "Metric": "FSR (nm)",
+    "Val_OS": 23.94702268323884,
+    "T_OS_dev_s": 74.0245952680707,
+    "T_OS_total_s": 85.06713545694947
+  },
+  {
+    "ID": 18,
+    "Ref": "Xu2008OE",
+    "Topology": "Ultra-Compact Microring (R=1.5 um)",
+    "Metric": "FSR (nm)",
+    "Val_OS": 82.62597280173445,
+    "T_OS_dev_s": 28.965359468013048,
+    "T_OS_total_s": 34.755113231018186
+  },
+  {
+    "ID": 19,
+    "Ref": "Zhang2013OE",
+    "Topology": "Compact SOI Y-Junction Splitter",
+    "Metric": "Total T",
+    "Val_OS": 0.956286246031259,
+    "T_OS_dev_s": 2.583314388990402,
+    "T_OS_total_s": 4.47831994201988
+  },
+  {
+    "ID": 20,
+    "Ref": "Lu2015OE",
+    "Topology": "SOI Directional Coupler (gap 160nm)",
+    "Metric": "Cross Coupling kappa^2",
+    "Val_OS": 0.9879684035868833,
+    "T_OS_dev_s": 2.7887475099414587,
+    "T_OS_total_s": 5.228847579099238
+  }
+]

@@ -3,7 +3,17 @@
 **Author:** Prof. Marcelo E. V. Segatto  
 **Affiliation:** IN-Foton (National Institute of Photonics for Digital Transformation) / Telecommunications Laboratory (LabTel) / Department of Electrical Engineering / Federal University of Espírito Santo (UFES), Vitória, ES, Brazil.
 
-This repository contains the complete, audited open-source codebase, Model Context Protocol (MCP) server, 220 nm SOI PDK knowledge base, paired Ansys Lumerical (`lumapi` & `.fsp`) comparison scripts, OS execution scripts, raw telemetry logs, and GDSII layouts accompanying our arXiv preprint. *(Per author policy, the LaTeX manuscript source is intentionally excluded from this repository.)*
+This repository contains the complete, audited open-source codebase, Model Context Protocol (MCP) server, 220 nm SOI PDK knowledge base, **20 strictly paired Ansys Lumerical (`lumapi` & `.fsp`) benchmarks** (10 vectorial FEM + 10 MPI-12 full-wave 2D-FDTD), OS execution scripts, raw telemetry logs, and GDSII layouts accompanying our arXiv preprint. *(Per author policy, the LaTeX manuscript source is intentionally excluded from this repository.)*
+
+---
+
+## Key Audited Results (`desktop-lab`: Intel Core i9-12900KF, 64 GB RAM)
+
+- **MCP Reliability & Self-Healing:** 14/14 nominal first-pass success, 6/6 injected fault interception (0.1 ms Pydantic/PDK guardrails; 0.62 s KLayout C++ DRC), and 3/3 autonomous closed-loop recoveries (`SH-01`, `SH-02`, `SH-03`).
+- **20 Audited Topologies (100% Paired Against Ansys Lumerical MODE & FDTD):**
+  - **#01–#10 (2D Vectorial FEM — `femwell` vs. Lumerical MODE):** Mean discrepancy **0.121%** (range 0.013%–0.508%); `femwell` faster on 8/10 structures (0.89–2.29 s vs. 2.14–2.38 s).
+  - **#11–#20 (2D Full-Wave FDTD — `PyMeep mpirun -np 12` vs. Lumerical FDTD):** Mean discrepancy **0.727%** (median 0.142%); `PyMeep` MPI-12 achieves up to **1.55× speedup** on compact devices (#19 Y-junction, #20 directional coupler) and 0.016%–0.066% error on gratings, Bragg stopbands, SWGs, and ultra-compact microrings.
+  - **Overall 20-Topology Agreement:** Mean discrepancy **0.424%**, median **0.087%**.
 
 ---
 
@@ -11,51 +21,21 @@ This repository contains the complete, audited open-source codebase, Model Conte
 
 ```text
 Smart-PhSoC/
-├── mcp_server/
-│   └── smart_phsoc_mcp.py                 # Live FastMCP (mcp v1.30.0) JSON-RPC 2.0 server with Pydantic + KLayout C++ DRC
-├── knowledge_base/
-│   └── soi_220nm_pdk.json                 # Machine-readable 220 nm SOI PDK rules, Sellmeier dispersion & numerical guardrails
+├── mcp_server/smart_phsoc_mcp.py          # Live FastMCP (mcp v1.30.0) JSON-RPC 2.0 server
+├── knowledge_base/soi_220nm_pdk.json      # Curated 220 nm SOI PDK rules, Sellmeier models & guardrails
 ├── benchmarks/
-│   ├── run_all_on_desktop_lab.sh          # End-to-end OS/systemd orchestration script executed on desktop-lab
-│   ├── run_agentic_telemetry.py           # 20-call MCP reliability suite + 3 real closed-loop self-healing workflows
-│   ├── b1_slot_waveguide_fem_vs_lumerical.py   # Benchmark 1: femwell FEM vs. Ansys Lumerical MODE (dispersion + 25->2.5 nm mesh)
-│   ├── b2_mrr_fdtd_pymeep_vs_lumerical.py      # Benchmark 2: PyMeep 2D-FDTD vs. Ansys Lumerical 2D-FDTD (dx=20 nm, 4500 fs)
-│   ├── b3_mzi_mesh_jax_vs_nelder_mead.py       # Benchmark 3: SAX+JAX autodiff vs. SciPy Nelder-Mead (2, 4, 8, 16 MZI stages)
-│   ├── suite_oe_verified_paired.py             # 10-topology audited Optics Express paired benchmark suite
-│   ├── fix_topologies_02_07_08_09.py           # Post-audit surgical polarization/energy-conservation fix script
-│   └── generate_ieee_figures.py                # IEEE-standard figure generator (3.5 x 2.625 in, white-background field maps)
+│   ├── run_20_mpi_on_desktop_lab.sh       # Master OS script (FEM + PyMeep mpirun -np 12 + Lumerical FDTD)
+│   ├── run_20_fem_part.py                 # Topologies #01-#10: femwell vs. Lumerical MODE
+│   ├── run_20_fdtd_meep_mpi.py            # Topologies #11-#20: PyMeep 2D-FDTD under mpirun -np 12
+│   ├── run_20_fdtd_lumerical.py           # Topologies #11-#20: Ansys Lumerical 2D-FDTD via lumapi
+│   ├── merge_20_suite.py                  # Unified 20-topology verification & CSV/JSON export
+│   ├── b1_slot_waveguide_fem_vs_lumerical.py  # Benchmark 1: Dispersion + 25->2.5 nm mesh study
+│   ├── run_agentic_telemetry.py           # 20-call MCP reliability + 3 self-healing traces
+│   └── generate_ieee_figures.py           # IEEE-standard figure generator (3.5 x 2.625 in, white-bg fields)
 ├── results/
-│   ├── *.json, *.csv, *.npz               # Raw audited datasets from desktop-lab
-│   ├── *.fsp                              # Ansys Lumerical FDTD project files for third-party verification
-│   └── gds_verified/*.gds                 # Parametric gdsfactory GDSII layouts verified by KLayout C++ DRC
-├── telemetry_logs/
-│   ├── agentic_telemetry_report.json      # Raw JSON traces for SH-01, SH-02, SH-03 and 20-call reliability stats
-│   └── sh03_attempt*.gds                  # Pre- and post-self-healing GDSII masks (12 DRC violations -> 0)
-├── logs/
-│   ├── master_run.log                     # Full workstation execution log
-│   └── fix_run.log                        # Post-audit verification log
-└── docs/
-    └── AUDITORIA_FORENSE_V1.md            # Internal forensic audit report documenting all v1->v2 corrections
-```
-
----
-
-## Hardware & Software Environment (`desktop-lab`)
-
-- **CPU / RAM:** 12th Gen Intel Core i9-12900KF (16 cores / 24 threads), 64 GB DDR4 RAM, Ubuntu Linux x86_64.
-- **Open-Source Python Stack (`photonic` Conda env, Python 3.12):** `femwell 0.1.12`, `scikit-fem 12.0.2`, `PyMeep` (OpenMPI 4.1), `sax 0.18.2`, `jax 0.9.2`, `gdsfactory 9.50.0`, `klayout 0.30.12`, `mcp 1.30.0`, `scipy 1.18.1`, `matplotlib 3.11.2`.
-- **Commercial Baseline:** Ansys Lumerical v261 (`MODE 7.27.4572`, `FDTD 8.35.4572`) via headless `lumapi`.
-- **LLM Reasoning Layer:** Google Gemini 2.5 Pro / Flash via HTTPS API (0 GB local GPU VRAM).
-
----
-
-## Quick Reproduction
-
-```bash
-# Run the complete audited suite via systemd-run (immune to SSH disconnect)
-systemd-run --user --unit=smart-phsoc-audit \
-  /bin/bash /home/segatto/Projetos/Smart-PhSoC/benchmarks/run_all_on_desktop_lab.sh
-
-# Or launch the live MCP server
-python mcp_server/smart_phsoc_mcp.py
+│   ├── suite_20_oe_audited_real.{csv,json}# Complete 20-topology paired dataset
+│   ├── lumerical_fsp_20/*.fsp             # All 10 Ansys Lumerical FDTD project files (#11-#20)
+│   └── gds_verified_20/*.gds              # All 20 parametric gdsfactory GDSII layouts
+├── telemetry_logs/                        # Raw JSON self-healing traces & pre/post DRC GDSII
+└── logs/master_20_mpi.log                 # Complete workstation execution log
 ```

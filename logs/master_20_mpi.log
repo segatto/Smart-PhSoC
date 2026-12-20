@@ -1,0 +1,949 @@
+============================================================
+Smart-PhSoC 20-Topology Paired Suite (MPI-12 vs Lumerical): dom 20 dez 2026 09:24:00 -03
+============================================================
+[1/4] Part 1: 10 Vectorial FEM Topologies (Femwell vs. Lumerical MODE)...
+=== Running Part 1: 10 Audited FEM Topologies (Femwell vs. Lumerical MODE) ===
+
+  [Femwell #01 Barrios2007] neff=1.644810 (1.40s) | DRC=0
+
+  [Femwell #02 Almeida2004OL] neff=1.827228 (1.98s) | DRC=0
+
+  [Femwell #03 Dai2011OE] neff=2.571734 (1.42s) | DRC=0
+
+  [Femwell #04 Covey2013OE] neff=2.248216 (2.29s) | DRC=0
+
+  [Femwell #05 Dai2006OE] neff=2.352273 (2.03s) | DRC=0
+
+  [Femwell #06 Vlasov2004OE] neff=2.270978 (1.33s) | DRC=0
+
+  [Femwell #07 Bogaerts2012] neff=2.444522 (2.14s) | DRC=0
+
+  [Femwell #08 Fukuda2006OE] neff=2.255974 (2.26s) | DRC=4
+
+  [Femwell #09 Dai2012OE] neff=2.631620 (0.89s) | DRC=0
+
+  [Femwell #10 Bauters2011OE] neff=1.465353 (2.65s) | DRC=0
+  [Paired  #01 Barrios2007] Femwell=1.644810 (1.40s) | Lumerical=1.645566 (2.27s) | err=0.046% | Slot TE0 (water clad)
+  [Paired  #02 Almeida2004OL] Femwell=1.827228 (1.98s) | Lumerical=1.825267 (2.16s) | err=0.107% | Paper neff~1.77
+  [Paired  #03 Dai2011OE] Femwell=2.571734 (1.42s) | Lumerical=2.572056 (2.14s) | err=0.013% | Air-clad asym. PSR
+  [Paired  #04 Covey2013OE] Femwell=2.248216 (2.29s) | Lumerical=2.249854 (2.37s) | err=0.073% | 50 nm SiO2 horiz. slot
+  [Paired  #05 Dai2006OE] Femwell=2.352273 (2.03s) | Lumerical=2.353551 (2.37s) | err=0.054% | SiO2-clad AWG arm
+  [Paired  #06 Vlasov2004OE] Femwell=2.270978 (1.33s) | Lumerical=2.273283 (2.24s) | err=0.101% | Paper neff~2.30
+  [Paired  #07 Bogaerts2012] Femwell=2.444522 (2.14s) | Lumerical=2.446000 (2.37s) | err=0.060% | Paper neff~2.44
+  [Paired  #08 Fukuda2006OE] Femwell=2.255974 (2.26s) | Lumerical=2.255072 (2.23s) | err=0.040% | Even TE supermode
+  [Paired  #09 Dai2012OE] Femwell=2.631620 (0.89s) | Lumerical=2.637033 (2.15s) | err=0.205% | Ridge TE0 mode
+  [Paired  #10 Bauters2011OE] Femwell=1.465353 (2.65s) | Lumerical=1.457943 (2.38s) | err=0.508% | Ultra-low-loss SiN
+Saved Part 1 (10 FEM topologies) to suite_20_part1_fem.json
+[2/4] Part 2A: 10 Full-Wave 2D-FDTD Topologies (PyMeep mpirun -np 12)...
+Using MPI version 4.1, 12 processes
+=== Running Part 2A: 10 Full-Wave 2D-FDTD Topologies in PyMeep MPI (12 processes) ===
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000514492 s
+Working in 2D dimensions.
+Computational cell is 19.34 x 6 x 0 with resolution 50
+     block, center = (0,0,0)
+          size (1e+20,0.22,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+time for set_epsilon = 0.0266518 s
+-----------
+MPB solved for frequency_1(2.24239,0,0) = 0.76252 after 16 iters
+MPB solved for frequency_1(1.81971,0,0) = 0.644682 after 7 iters
+MPB solved for frequency_1(1.82143,0,0) = 0.645161 after 5 iters
+MPB solved for frequency_1(1.82143,0,0) = 0.645161 after 1 iters
+field decay(t = 20.01): 3.896913277346288e-06 / 3.896913277346288e-06 = 1.0
+field decay(t = 40.02): 0.05810749000144403 / 0.05810749000144403 = 1.0
+field decay(t = 60.03): 4.83669871706839 / 4.83669871706839 = 1.0
+field decay(t = 80.04): 6.673518211031922 / 6.673518211031922 = 1.0
+on time step 9062 (time=90.62), 0.000441433 s/step
+field decay(t = 100.05): 1.9685606817375703 / 6.673518211031922 = 0.29498094101000033
+field decay(t = 120.06): 0.005456606705156757 / 6.673518211031922 = 0.0008176506802868236
+field decay(t = 140.07): 8.499353169656681e-08 / 6.673518211031922 = 1.273594062515105e-08
+run 0 finished at t = 140.07 (14007 timesteps)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000543681 s
+Working in 2D dimensions.
+Computational cell is 19.34 x 6 x 0 with resolution 50
+     block, center = (0,0,0)
+          size (1e+20,0.22,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+     block, center = (-5.355,0.075,0)
+          size (0.315,0.07,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-4.725,0.075,0)
+          size (0.315,0.07,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-4.095,0.075,0)
+          size (0.315,0.07,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-3.465,0.075,0)
+          size (0.315,0.07,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-2.835,0.075,0)
+          size (0.315,0.07,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-2.205,0.075,0)
+          size (0.315,0.07,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-1.575,0.075,0)
+          size (0.315,0.07,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-0.945,0.075,0)
+          size (0.315,0.07,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-0.315,0.075,0)
+          size (0.315,0.07,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     ...(+ 9 objects not shown)...
+time for set_epsilon = 0.0396488 s
+-----------
+MPB solved for frequency_1(2.24239,0,0) = 0.76252 after 16 iters
+MPB solved for frequency_1(1.81971,0,0) = 0.644682 after 7 iters
+MPB solved for frequency_1(1.82143,0,0) = 0.645161 after 5 iters
+MPB solved for frequency_1(1.82143,0,0) = 0.645161 after 1 iters
+field decay(t = 25.01): 4.080886707660233e-12 / 4.080886707660233e-12 = 1.0
+field decay(t = 50.02): 6.351565775367642e-06 / 6.351565775367642e-06 = 1.0
+field decay(t = 75.03): 0.022308171587956692 / 0.022308171587956692 = 1.0
+on time step 9000 (time=90), 0.000444484 s/step
+field decay(t = 100.04): 0.09728853084536693 / 0.09728853084536693 = 1.0
+field decay(t = 125.05): 0.050667699842172134 / 0.09728853084536693 = 0.5207982832293436
+field decay(t = 150.06): 0.00018315771716300548 / 0.09728853084536693 = 0.0018826239390347193
+field decay(t = 175.07): 2.0443310383905015e-06 / 0.09728853084536693 = 2.101307338724045e-05
+run 0 finished at t = 175.07 (17507 timesteps)
+  [MPI-Meep #11 Antelius2011OE] eta=0.4066 | t_dev=7.76s (+ref=6.18s)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000465266 s
+Working in 2D dimensions.
+Computational cell is 18.98 x 6 x 0 with resolution 50
+     block, center = (0,0,0)
+          size (1e+20,0.22,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+time for set_epsilon = 0.022968 s
+-----------
+MPB solved for frequency_1(2.24239,0,0) = 0.76252 after 16 iters
+MPB solved for frequency_1(1.81971,0,0) = 0.644682 after 7 iters
+MPB solved for frequency_1(1.82143,0,0) = 0.645161 after 5 iters
+MPB solved for frequency_1(1.82143,0,0) = 0.645161 after 1 iters
+field decay(t = 20.01): 3.896913277346288e-06 / 3.896913277346288e-06 = 1.0
+field decay(t = 40.02): 0.05810749000144403 / 0.05810749000144403 = 1.0
+field decay(t = 60.03): 4.836698717068308 / 4.836698717068308 = 1.0
+field decay(t = 80.04): 6.673518211031674 / 6.673518211031674 = 1.0
+on time step 8667 (time=86.67), 0.000461528 s/step
+field decay(t = 100.05): 1.9685606817356252 / 6.673518211031674 = 0.2949809410097198
+field decay(t = 120.06): 0.005456606704780723 / 6.673518211031674 = 0.0008176506802305066
+field decay(t = 140.07): 8.499343247157946e-08 / 6.673518211031674 = 1.2735925756684214e-08
+run 0 finished at t = 140.07 (14007 timesteps)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000403637 s
+Working in 2D dimensions.
+Computational cell is 18.98 x 6 x 0 with resolution 50
+     block, center = (0,0,0)
+          size (1e+20,0.22,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+     block, center = (-5.185,0.185,0)
+          size (0.2928,0.15,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+     block, center = (-4.575,0.185,0)
+          size (0.2928,0.15,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+     block, center = (-3.965,0.185,0)
+          size (0.2928,0.15,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+     block, center = (-3.355,0.185,0)
+          size (0.2928,0.15,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+     block, center = (-2.745,0.185,0)
+          size (0.2928,0.15,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+     block, center = (-2.135,0.185,0)
+          size (0.2928,0.15,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+     block, center = (-1.525,0.185,0)
+          size (0.2928,0.15,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+     block, center = (-0.915,0.185,0)
+          size (0.2928,0.15,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+     block, center = (-0.305,0.185,0)
+          size (0.2928,0.15,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (12.0805,12.0805,12.0805)
+     ...(+ 9 objects not shown)...
+time for set_epsilon = 0.0396352 s
+-----------
+MPB solved for frequency_1(2.24239,0,0) = 0.76252 after 16 iters
+MPB solved for frequency_1(1.81971,0,0) = 0.644682 after 7 iters
+MPB solved for frequency_1(1.82143,0,0) = 0.645161 after 5 iters
+MPB solved for frequency_1(1.82143,0,0) = 0.645161 after 1 iters
+field decay(t = 25.01): 1.4429021493597378e-12 / 1.4429021493597378e-12 = 1.0
+field decay(t = 50.02): 7.290521770950239e-07 / 7.290521770950239e-07 = 1.0
+field decay(t = 75.03): 0.014055604861705822 / 0.014055604861705822 = 1.0
+on time step 9346 (time=93.46), 0.000427993 s/step
+field decay(t = 100.04): 0.08868162711847476 / 0.08868162711847476 = 1.0
+field decay(t = 125.05): 0.05577357368192064 / 0.08868162711847476 = 0.6289191515104882
+field decay(t = 150.06): 5.694500447174465e-05 / 0.08868162711847476 = 0.0006421285481790791
+field decay(t = 175.07): 3.661417065118955e-05 / 0.08868162711847476 = 0.0004128721116300068
+on time step 18870 (time=188.7), 0.000419994 s/step
+field decay(t = 200.08): 1.655646989893948e-07 / 0.08868162711847476 = 1.8669560355292945e-06
+run 0 finished at t = 200.08 (20008 timesteps)
+  [MPI-Meep #12 Roelkens2006OE] eta=0.4493 | t_dev=8.52s (+ref=6.31s)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000444324 s
+Working in 2D dimensions.
+Computational cell is 34 x 9 x 0 with resolution 40
+     block, center = (0,0.8,0)
+          size (1e+20,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.040107 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.720144 after 10 iters
+MPB solved for frequency_1(1.60071,0,0) = 0.645666 after 7 iters
+MPB solved for frequency_1(1.59913,0,0) = 0.645161 after 4 iters
+MPB solved for frequency_1(1.59913,0,0) = 0.645161 after 1 iters
+field decay(t = 40.025000000000006): 2.099227935063476e-43 / 2.099227935063476e-43 = 1.0
+field decay(t = 60.0375): 5.107327268497398e-13 / 5.107327268497398e-13 = 1.0
+field decay(t = 80.05000000000001): 2.2361771875405504e-10 / 2.2361771875405504e-10 = 1.0
+field decay(t = 100.0625): 2.0386657421128157e-07 / 2.0386657421128157e-07 = 1.0
+on time step 8529 (time=106.613), 0.000469011 s/step
+field decay(t = 120.075): 0.001256025049234438 / 0.001256025049234438 = 1.0
+field decay(t = 140.0875): 0.7119321762869874 / 0.7119321762869874 = 1.0
+field decay(t = 160.10000000000002): 20.697942621914784 / 20.697942621914784 = 1.0
+field decay(t = 180.1125): 43.71583175263247 / 43.71583175263247 = 1.0
+field decay(t = 200.125): 37.58405101593954 / 43.71583175263247 = 0.8597354667437229
+field decay(t = 220.13750000000002): 3.4008847149283925 / 43.71583175263247 = 0.07779526497796989
+on time step 18442 (time=230.525), 0.000403536 s/step
+field decay(t = 240.15): 0.016540062208084415 / 43.71583175263247 = 0.0003783540549263005
+field decay(t = 260.1625): 5.189413283480426e-06 / 43.71583175263247 = 1.1870787024812656e-07
+run 0 finished at t = 260.1625 (20813 timesteps)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000517187 s
+Working in 2D dimensions.
+Computational cell is 34 x 9 x 0 with resolution 40
+     block, center = (0,0,0)
+          size (24,4,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-15,0.8,0)
+          size (6,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-15,-0.8,0)
+          size (6,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (15,0.8,0)
+          size (6,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (15,-0.8,0)
+          size (6,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.0659435 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.720144 after 10 iters
+MPB solved for frequency_1(1.60071,0,0) = 0.645666 after 7 iters
+MPB solved for frequency_1(1.59913,0,0) = 0.645161 after 4 iters
+MPB solved for frequency_1(1.59913,0,0) = 0.645161 after 1 iters
+field decay(t = 50.025000000000006): 1.1979619898057843e-16 / 1.1979619898057843e-16 = 1.0
+field decay(t = 75.03750000000001): 1.4280155236836536e-11 / 1.4280155236836536e-11 = 1.0
+field decay(t = 100.05000000000001): 1.4265634937336736e-07 / 1.4265634937336736e-07 = 1.0
+field decay(t = 125.0625): 0.003977700779342859 / 0.003977700779342859 = 1.0
+on time step 10038 (time=125.475), 0.000398516 s/step
+field decay(t = 150.07500000000002): 0.569643993735593 / 0.569643993735593 = 1.0
+field decay(t = 175.0875): 1.0606283431811618 / 1.0606283431811618 = 1.0
+field decay(t = 200.10000000000002): 0.39951518658152324 / 1.0606283431811618 = 0.37667783361629775
+field decay(t = 225.1125): 0.025089777374561622 / 1.0606283431811618 = 0.023655578823501357
+field decay(t = 250.125): 0.001073592580334759 / 1.0606283431811618 = 0.0010122231668019668
+on time step 20030 (time=250.375), 0.000400322 s/step
+field decay(t = 275.1375): 0.0006262917020602661 / 1.0606283431811618 = 0.0005904911990017333
+field decay(t = 300.15000000000003): 0.013447204738740734 / 1.0606283431811618 = 0.012678526672602665
+field decay(t = 325.1625): 0.014635841325785982 / 1.0606283431811618 = 0.013799217624043911
+field decay(t = 350.175): 0.03156701776467536 / 1.0606283431811618 = 0.0297625628879536
+on time step 30002 (time=375.025), 0.000401148 s/step
+field decay(t = 375.1875): 0.03212809443066805 / 1.0606283431811618 = 0.030291566916178833
+field decay(t = 400.20000000000005): 0.02447438080704053 / 1.0606283431811618 = 0.023075359964107763
+field decay(t = 425.21250000000003): 0.00696371043725447 / 1.0606283431811618 = 0.006565646187021636
+field decay(t = 450.225): 0.0006345910346654462 / 1.0606283431811618 = 0.0005983161196334861
+field decay(t = 475.2375): 2.3048917468477042e-05 / 1.0606283431811618 = 2.1731379909522318e-05
+run 0 finished at t = 475.2375 (38019 timesteps)
+  [MPI-Meep #13 Tseng2007OE] T_tot=0.4001 | t_dev=15.29s (+ref=9.00s)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000402349 s
+Working in 2D dimensions.
+Computational cell is 22.8 x 9 x 0 with resolution 40
+     block, center = (0,0,0)
+          size (1e+20,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.030951 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.720144 after 10 iters
+MPB solved for frequency_1(1.60071,0,0) = 0.645666 after 7 iters
+MPB solved for frequency_1(1.59913,0,0) = 0.645161 after 4 iters
+MPB solved for frequency_1(1.59913,0,0) = 0.645161 after 1 iters
+field decay(t = 20.012500000000003): 6.723477558153269e-171 / 6.723477558153269e-171 = 1.0
+field decay(t = 40.025000000000006): 5.239186082602564e-13 / 5.239186082602564e-13 = 1.0
+field decay(t = 60.0375): 5.696494426532451e-09 / 5.696494426532451e-09 = 1.0
+field decay(t = 80.05000000000001): 0.00016365179180650565 / 0.00016365179180650565 = 1.0
+field decay(t = 100.0625): 0.19721314752137079 / 0.19721314752137079 = 1.0
+field decay(t = 120.075): 12.591903351185165 / 12.591903351185165 = 1.0
+on time step 11014 (time=137.675), 0.000363198 s/step
+field decay(t = 140.0875): 43.74711032601928 / 43.74711032601928 = 1.0
+field decay(t = 160.10000000000002): 43.37077957468393 / 43.74711032601928 = 0.99139758606841
+field decay(t = 180.1125): 8.0530109692163 / 43.74711032601928 = 0.18408098064540382
+field decay(t = 200.125): 0.08044867557854925 / 43.74711032601928 = 0.0018389483323359333
+field decay(t = 220.13750000000002): 4.3238144904480554e-05 / 43.74711032601928 = 9.883657362110151e-07
+run 0 finished at t = 220.13750000000002 (17611 timesteps)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000404996 s
+Working in 2D dimensions.
+Computational cell is 22.8 x 9 x 0 with resolution 40
+     block, center = (0,0,0)
+          size (12.8,4,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-9.4,0,0)
+          size (6,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (9.4,1,0)
+          size (6,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (9.4,-1,0)
+          size (6,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.0477416 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.720144 after 10 iters
+MPB solved for frequency_1(1.60071,0,0) = 0.645666 after 7 iters
+MPB solved for frequency_1(1.59913,0,0) = 0.645161 after 4 iters
+MPB solved for frequency_1(1.59913,0,0) = 0.645161 after 1 iters
+field decay(t = 25.012500000000003): 2.1853498281789942e-48 / 2.1853498281789942e-48 = 1.0
+field decay(t = 50.025000000000006): 6.666226358922812e-12 / 6.666226358922812e-12 = 1.0
+field decay(t = 75.03750000000001): 1.827247248353519e-05 / 1.827247248353519e-05 = 1.0
+field decay(t = 100.05000000000001): 0.10289855284917881 / 0.10289855284917881 = 1.0
+field decay(t = 125.0625): 7.4815976829952735 / 7.4815976829952735 = 1.0
+on time step 11583 (time=144.787), 0.000345351 s/step
+field decay(t = 150.07500000000002): 12.612099798750599 / 12.612099798750599 = 1.0
+field decay(t = 175.0875): 6.77966628580822 / 12.612099798750599 = 0.5375525403374812
+field decay(t = 200.10000000000002): 0.06983058970979698 / 12.612099798750599 = 0.0055367933035793656
+field decay(t = 225.1125): 0.013946907531299041 / 12.612099798750599 = 0.0011058354876545358
+field decay(t = 250.125): 0.026905787041744466 / 12.612099798750599 = 0.0021333312827424545
+field decay(t = 275.1375): 0.025508640766979312 / 12.612099798750599 = 0.00202255303827411
+on time step 23242 (time=290.525), 0.000343106 s/step
+field decay(t = 300.15000000000003): 0.0019168872779102642 / 12.612099798750599 = 0.00015198795668427539
+field decay(t = 325.1625): 0.0016327777611054525 / 12.612099798750599 = 0.00012946121479844312
+field decay(t = 350.175): 0.004888291348286353 / 12.612099798750599 = 0.0003875874300305335
+field decay(t = 375.1875): 0.005016456161977154 / 12.612099798750599 = 0.00039774948200727863
+field decay(t = 400.20000000000005): 0.0013545475810748232 / 12.612099798750599 = 0.00010740063928204959
+field decay(t = 425.21250000000003): 0.00036672028924045284 / 12.612099798750599 = 2.9076862306210226e-05
+run 0 finished at t = 425.21250000000003 (34017 timesteps)
+  [MPI-Meep #14 MaeseNovo2013OE] T_tot=0.6940 | t_dev=11.74s (+ref=6.41s)
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000356236 s
+Working in 2D dimensions.
+Computational cell is 18.68 x 5 x 0 with resolution 50
+     block, center = (0,0,0)
+          size (1e+20,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.0207743 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.720559 after 10 iters
+MPB solved for frequency_1(1.59933,0,0) = 0.645679 after 7 iters
+MPB solved for frequency_1(1.59771,0,0) = 0.645161 after 5 iters
+MPB solved for frequency_1(1.59771,0,0) = 0.645161 after 1 iters
+field decay(t = 20.01): 5.4055922624949094e-43 / 5.4055922624949094e-43 = 1.0
+field decay(t = 40.02): 3.293453503413491e-11 / 3.293453503413491e-11 = 1.0
+field decay(t = 60.03): 1.4045201261140215e-05 / 1.4045201261140215e-05 = 1.0
+field decay(t = 80.04): 0.2791850920398586 / 0.2791850920398586 = 1.0
+field decay(t = 100.05): 29.172955382014518 / 29.172955382014518 = 1.0
+field decay(t = 120.06): 43.93038038687726 / 43.93038038687726 = 1.0
+on time step 12144 (time=121.44), 0.000329391 s/step
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+field decay(t = 140.07): 17.095792281775925 / 43.93038038687726 = 0.3891564819430228
+field decay(t = 160.08): 0.05567831996003236 / 43.93038038687726 = 0.0012674217584663667
+field decay(t = 180.09): 1.003334749574956e-06 / 43.93038038687726 = 2.283920013300565e-08
+run 0 finished at t = 180.09 (18009 timesteps)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000454496 s
+Working in 2D dimensions.
+Computational cell is 18.68 x 5 x 0 with resolution 50
+     block, center = (0,0,0)
+          size (1e+20,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-5.185,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-4.88,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-4.575,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-4.27,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-3.965,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-3.66,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-3.355,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-3.05,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-2.745,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 26 objects not shown)...
+time for set_epsilon = 0.0382535 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.720559 after 10 iters
+MPB solved for frequency_1(1.59933,0,0) = 0.645679 after 7 iters
+MPB solved for frequency_1(1.59771,0,0) = 0.645161 after 5 iters
+MPB solved for frequency_1(1.59771,0,0) = 0.645161 after 1 iters
+field decay(t = 25.01): 2.096114453623167e-14 / 2.096114453623167e-14 = 1.0
+field decay(t = 50.02): 2.2892742180026777e-08 / 2.2892742180026777e-08 = 1.0
+field decay(t = 75.03): 0.049875430309268096 / 0.049875430309268096 = 1.0
+field decay(t = 100.04): 29.333190093322944 / 29.333190093322944 = 1.0
+on time step 10916 (time=109.16), 0.000366435 s/step
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+field decay(t = 125.05): 42.388182976943675 / 42.388182976943675 = 1.0
+field decay(t = 150.06): 4.859839631544189 / 42.388182976943675 = 0.11465081280288933
+field decay(t = 175.07): 0.007478801438022439 / 42.388182976943675 = 0.00017643599967685344
+field decay(t = 200.08): 0.00024281148754348212 / 42.388182976943675 = 5.7282825186339146e-06
+run 0 finished at t = 200.08 (20008 timesteps)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000470034 s
+Working in 2D dimensions.
+Computational cell is 18.68 x 5 x 0 with resolution 50
+     block, center = (0,0,0)
+          size (1e+20,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-5.185,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-4.88,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-4.575,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-4.27,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-3.965,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-3.66,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-3.355,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-3.05,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-2.745,0,0)
+          size (0.1525,0.62,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 26 objects not shown)...
+time for set_epsilon = 0.0391274 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.720559 after 10 iters
+MPB solved for frequency_1(1.59933,0,0) = 0.645679 after 7 iters
+MPB solved for frequency_1(1.59771,0,0) = 0.645161 after 5 iters
+MPB solved for frequency_1(1.59771,0,0) = 0.645161 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=90.0)
+run 0 finished at t = 90.0 (9000 timesteps)
+  [MPI-Meep #15 Wang2015OE] lambda_B=1.5500um | t_dev=7.34s (+ref=5.94s)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000312739 s
+Working in 2D dimensions.
+Computational cell is 14 x 5 x 0 with resolution 50
+     block, center = (0,0,0)
+          size (1e+20,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.0147239 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.720559 after 10 iters
+MPB solved for frequency_1(1.59933,0,0) = 0.645679 after 7 iters
+MPB solved for frequency_1(1.59771,0,0) = 0.645161 after 5 iters
+MPB solved for frequency_1(1.59771,0,0) = 0.645161 after 1 iters
+field decay(t = 20.01): 2.2011444849170043e-13 / 2.2011444849170043e-13 = 1.0
+field decay(t = 40.02): 8.934106576066702e-08 / 8.934106576066702e-08 = 1.0
+field decay(t = 60.03): 0.0010105192607188025 / 0.0010105192607188025 = 1.0
+field decay(t = 80.04): 0.629269951323029 / 0.629269951323029 = 1.0
+field decay(t = 100.05): 21.235689880512133 / 21.235689880512133 = 1.0
+field decay(t = 120.06): 43.911553684926375 / 43.911553684926375 = 1.0
+field decay(t = 140.07): 38.6850199359039 / 43.911553684926375 = 0.8809758865167051
+field decay(t = 160.08): 3.7987144704520865 / 43.911553684926375 = 0.086508313910015
+on time step 17552 (time=175.52), 0.000227905 s/step
+field decay(t = 180.09): 0.020085754272643783 / 43.911553684926375 = 0.00045741388284192434
+field decay(t = 200.1): 5.713770363903379e-06 / 43.911553684926375 = 1.3011997719098605e-07
+run 0 finished at t = 200.1 (20010 timesteps)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000380732 s
+Working in 2D dimensions.
+Computational cell is 14 x 5 x 0 with resolution 50
+     block, center = (-5,0,0)
+          size (4,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (5,0,0)
+          size (4,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-2.875,0,0)
+          size (0.125,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-2.625,0,0)
+          size (0.125,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-2.375,0,0)
+          size (0.125,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-2.125,0,0)
+          size (0.125,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-1.875,0,0)
+          size (0.125,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-1.625,0,0)
+          size (0.125,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-1.375,0,0)
+          size (0.125,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-1.125,0,0)
+          size (0.125,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 16 objects not shown)...
+time for set_epsilon = 0.0295146 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.720559 after 10 iters
+MPB solved for frequency_1(1.59933,0,0) = 0.645679 after 7 iters
+MPB solved for frequency_1(1.59771,0,0) = 0.645161 after 5 iters
+MPB solved for frequency_1(1.59771,0,0) = 0.645161 after 1 iters
+field decay(t = 25.01): 7.623971243483082e-12 / 7.623971243483082e-12 = 1.0
+field decay(t = 50.02): 0.00010163511343633147 / 0.00010163511343633147 = 1.0
+field decay(t = 75.03): 0.4778496226814667 / 0.4778496226814667 = 1.0
+field decay(t = 100.04): 28.512390100989336 / 28.512390100989336 = 1.0
+field decay(t = 125.05): 40.08209615911456 / 40.08209615911456 = 1.0
+field decay(t = 150.06): 15.977482651215928 / 40.08209615911456 = 0.39861893918396507
+field decay(t = 175.07): 0.10142276834732308 / 40.08209615911456 = 0.002530375855212348
+on time step 17615 (time=176.15), 0.000227086 s/step
+field decay(t = 200.08): 7.460824583487679e-06 / 40.08209615911456 = 1.8613858301896985e-07
+run 0 finished at t = 200.08 (20008 timesteps)
+  [MPI-Meep #16 Bock2010OE] T_swg=0.8582 | t_dev=4.57s (+ref=4.57s)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000489566 s
+Working in 2D dimensions.
+Computational cell is 16 x 16 x 0 with resolution 50
+     block, center = (0,-5.59,0)
+          size (1e+20,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.0568467 s
+-----------
+MPB solved for frequency_1(1.83417,0,0) = 0.735546 after 10 iters
+MPB solved for frequency_1(1.55418,0,0) = 0.646558 after 7 iters
+MPB solved for frequency_1(1.55188,0,0) = 0.645833 after 5 iters
+MPB solved for frequency_1(1.55188,0,0) = 0.645833 after 1 iters
+field decay(t = 25.01): 2.7517216290521335e-13 / 2.7517216290521335e-13 = 1.0
+field decay(t = 50.02): 5.671892687438734e-07 / 5.671892687438734e-07 = 1.0
+field decay(t = 75.03): 0.01577257685191398 / 0.01577257685191398 = 1.0
+on time step 8141 (time=81.41), 0.000491371 s/step
+field decay(t = 100.04): 7.01822883449144 / 7.01822883449144 = 1.0
+field decay(t = 125.05): 48.50144959290797 / 48.50144959290797 = 1.0
+field decay(t = 150.06): 47.497459976300426 / 48.50144959290797 = 0.9792998018608841
+on time step 16366 (time=163.66), 0.000486355 s/step
+field decay(t = 175.07): 3.8877254811527235 / 48.50144959290797 = 0.08015689250082123
+field decay(t = 200.08): 0.004896379959944635 / 48.50144959290797 = 0.00010095327049071538
+field decay(t = 225.09): 9.45868511033796e-08 / 48.50144959290797 = 1.950186064484357e-09
+run 0 finished at t = 225.09 (22509 timesteps)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000546952 s
+Working in 2D dimensions.
+Computational cell is 16 x 16 x 0 with resolution 50
+     block, center = (0,-5.59,0)
+          size (1e+20,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (0,0,0)
+          radius 5.225, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (0,0,0)
+          radius 4.775, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+time for set_epsilon = 0.162316 s
+-----------
+MPB solved for frequency_1(1.83417,0,0) = 0.735546 after 10 iters
+MPB solved for frequency_1(1.55418,0,0) = 0.646558 after 7 iters
+MPB solved for frequency_1(1.55188,0,0) = 0.645833 after 5 iters
+MPB solved for frequency_1(1.55188,0,0) = 0.645833 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=1349.066061)
+Meep progress: 72.28/1349.066061 = 5.4% done in 4.0s, 70.7s to go
+on time step 7228 (time=72.28), 0.000553461 s/step
+Meep progress: 145.22/1349.066061 = 10.8% done in 8.0s, 66.3s to go
+on time step 14522 (time=145.22), 0.000548448 s/step
+Meep progress: 218.28/1349.066061 = 16.2% done in 12.0s, 62.2s to go
+on time step 21828 (time=218.28), 0.000547557 s/step
+Meep progress: 291.38/1349.066061 = 21.6% done in 16.0s, 58.1s to go
+on time step 29138 (time=291.38), 0.000547256 s/step
+Meep progress: 364.49/1349.066061 = 27.0% done in 20.0s, 54.0s to go
+on time step 36449 (time=364.49), 0.000547123 s/step
+Meep progress: 437.59000000000003/1349.066061 = 32.4% done in 24.0s, 50.0s to go
+on time step 43759 (time=437.59), 0.000547226 s/step
+Meep progress: 510.67/1349.066061 = 37.9% done in 28.0s, 46.0s to go
+on time step 51067 (time=510.67), 0.000547414 s/step
+Meep progress: 583.79/1349.066061 = 43.3% done in 32.0s, 42.0s to go
+on time step 58379 (time=583.79), 0.000547092 s/step
+Meep progress: 656.92/1349.066061 = 48.7% done in 36.0s, 37.9s to go
+on time step 65692 (time=656.92), 0.000547029 s/step
+Meep progress: 730.04/1349.066061 = 54.1% done in 40.0s, 33.9s to go
+on time step 73004 (time=730.04), 0.000547125 s/step
+Meep progress: 803.2/1349.066061 = 59.5% done in 44.0s, 29.9s to go
+on time step 80320 (time=803.2), 0.000546793 s/step
+Meep progress: 876.32/1349.066061 = 65.0% done in 48.0s, 25.9s to go
+on time step 87632 (time=876.32), 0.000547098 s/step
+Meep progress: 949.45/1349.066061 = 70.4% done in 52.0s, 21.9s to go
+on time step 94945 (time=949.45), 0.000547013 s/step
+Meep progress: 1022.6/1349.066061 = 75.8% done in 56.0s, 17.9s to go
+on time step 102260 (time=1022.6), 0.000546838 s/step
+Meep progress: 1095.76/1349.066061 = 81.2% done in 60.0s, 13.9s to go
+on time step 109576 (time=1095.76), 0.00054676 s/step
+Meep progress: 1168.89/1349.066061 = 86.6% done in 64.0s, 9.9s to go
+on time step 116889 (time=1168.89), 0.000547028 s/step
+Meep progress: 1242.04/1349.066061 = 92.1% done in 68.0s, 5.9s to go
+on time step 124204 (time=1242.04), 0.000546873 s/step
+Meep progress: 1315.22/1349.066061 = 97.5% done in 72.0s, 1.9s to go
+on time step 131522 (time=1315.22), 0.000546612 s/step
+run 0 finished at t = 1349.07 (134907 timesteps)
+  [MPI-Meep #17 Bogaerts2012] FSR=23.947nm | t_dev=74.02s (+ref=11.04s)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000349522 s
+Working in 2D dimensions.
+Computational cell is 10 x 10 x 0 with resolution 50
+     block, center = (0,-2.07,0)
+          size (1e+20,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.0162946 s
+-----------
+MPB solved for frequency_1(1.83992,0,0) = 0.737388 after 10 iters
+MPB solved for frequency_1(1.56058,0,0) = 0.648578 after 7 iters
+MPB solved for frequency_1(1.5583,0,0) = 0.647858 after 5 iters
+MPB solved for frequency_1(1.5583,0,0) = 0.647858 after 1 iters
+field decay(t = 25.01): 7.062831760496095e-07 / 7.062831760496095e-07 = 1.0
+field decay(t = 50.02): 8.195509482225361 / 8.195509482225361 = 1.0
+field decay(t = 75.03): 48.490300505735696 / 48.490300505735696 = 1.0
+on time step 8660 (time=86.6), 0.000461902 s/step
+field decay(t = 100.04): 3.279239109167141 / 48.490300505735696 = 0.06762670214384947
+field decay(t = 125.05): 4.1705292536794215e-08 / 48.490300505735696 = 8.600749449234922e-10
+run 0 finished at t = 125.05 (12505 timesteps)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000380718 s
+Working in 2D dimensions.
+Computational cell is 10 x 10 x 0 with resolution 50
+     block, center = (0,-2.07,0)
+          size (1e+20,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (0,0,0)
+          radius 1.725, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (0,0,0)
+          radius 1.275, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+time for set_epsilon = 0.0574726 s
+-----------
+MPB solved for frequency_1(1.83992,0,0) = 0.737388 after 10 iters
+MPB solved for frequency_1(1.56058,0,0) = 0.648578 after 7 iters
+MPB solved for frequency_1(1.5583,0,0) = 0.647858 after 5 iters
+MPB solved for frequency_1(1.5583,0,0) = 0.647858 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=659.5434075999999)
+Meep progress: 90.89/659.5434075999999 = 13.8% done in 4.0s, 25.0s to go
+on time step 9089 (time=90.89), 0.000440095 s/step
+Meep progress: 182.14000000000001/659.5434075999999 = 27.6% done in 8.0s, 21.0s to go
+on time step 18214 (time=182.14), 0.000438382 s/step
+Meep progress: 273.26/659.5434075999999 = 41.4% done in 12.0s, 17.0s to go
+on time step 27326 (time=273.26), 0.000439015 s/step
+Meep progress: 365.17/659.5434075999999 = 55.4% done in 16.0s, 12.9s to go
+on time step 36517 (time=365.17), 0.00043522 s/step
+Meep progress: 456.33/659.5434075999999 = 69.2% done in 20.0s, 8.9s to go
+on time step 45633 (time=456.33), 0.000438801 s/step
+Meep progress: 547.59/659.5434075999999 = 83.0% done in 24.0s, 4.9s to go
+on time step 54759 (time=547.59), 0.000438351 s/step
+Meep progress: 638.94/659.5434075999999 = 96.9% done in 28.0s, 0.9s to go
+on time step 63894 (time=638.94), 0.000437891 s/step
+run 0 finished at t = 659.5500000000001 (65955 timesteps)
+  [MPI-Meep #18 Xu2008OE] FSR=82.626nm | t_dev=28.97s (+ref=5.79s)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000272109 s
+Working in 2D dimensions.
+Computational cell is 14 x 6 x 0 with resolution 40
+     block, center = (0,0,0)
+          size (1e+20,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.0144043 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.720147 after 10 iters
+MPB solved for frequency_1(1.60069,0,0) = 0.64567 after 7 iters
+MPB solved for frequency_1(1.59909,0,0) = 0.645161 after 4 iters
+MPB solved for frequency_1(1.59909,0,0) = 0.645161 after 1 iters
+field decay(t = 20.012500000000003): 3.5293285030365816e-13 / 3.5293285030365816e-13 = 1.0
+field decay(t = 40.025000000000006): 3.690690997300254e-07 / 3.690690997300254e-07 = 1.0
+field decay(t = 60.0375): 0.002896970766290363 / 0.002896970766290363 = 1.0
+field decay(t = 80.05000000000001): 1.0185574448579569 / 1.0185574448579569 = 1.0
+field decay(t = 100.0625): 25.6473515998159 / 25.6473515998159 = 1.0
+field decay(t = 120.075): 43.755747586411694 / 43.755747586411694 = 1.0
+field decay(t = 140.0875): 33.23757013909845 / 43.755747586411694 = 0.7596160955417054
+field decay(t = 160.10000000000002): 2.17315666267365 / 43.755747586411694 = 0.04966562754714587
+field decay(t = 180.1125): 0.007646455439954155 / 43.755747586411694 = 0.00017475316642352956
+field decay(t = 200.125): 2.127892254869833e-06 / 43.755747586411694 = 4.8631148414674735e-08
+run 0 finished at t = 200.125 (16010 timesteps)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000477813 s
+Working in 2D dimensions.
+Computational cell is 14 x 6 x 0 with resolution 40
+     block, center = (-4.5,0,0)
+          size (5,0.5,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     prism, center = (1.5,0.59375,5e+19)
+          height 1e+20, axis (0,0,1), sidewall angle: 0 radians, 8 vertices:
+          (-3,0,0)
+          (-1,0,0)
+          (3,0.75,0)
+          (7,0.75,0)
+          (7,1.25,0)
+          (3,1.25,0)
+          (-1,0.5,0)
+          (-3,0.25,0)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     prism, center = (1.5,-0.59375,5e+19)
+          height 1e+20, axis (0,0,1), sidewall angle: 0 radians, 8 vertices:
+          (-3,-0.25,0)
+          (-1,-0.5,0)
+          (3,-1.25,0)
+          (7,-1.25,0)
+          (7,-0.75,0)
+          (3,-0.75,0)
+          (-1,0,0)
+          (-3,0,0)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.474759 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.720147 after 10 iters
+MPB solved for frequency_1(1.60069,0,0) = 0.64567 after 7 iters
+MPB solved for frequency_1(1.59909,0,0) = 0.645161 after 4 iters
+MPB solved for frequency_1(1.59909,0,0) = 0.645161 after 1 iters
+field decay(t = 25.012500000000003): 3.231826813566802e-12 / 3.231826813566802e-12 = 1.0
+field decay(t = 50.025000000000006): 2.0885682184896697e-05 / 2.0885682184896697e-05 = 1.0
+field decay(t = 75.03750000000001): 0.1332378818618648 / 0.1332378818618648 = 1.0
+field decay(t = 100.05000000000001): 10.70217116068933 / 10.70217116068933 = 1.0
+field decay(t = 125.0625): 18.180501683328433 / 18.180501683328433 = 1.0
+field decay(t = 150.07500000000002): 8.899883777026119 / 18.180501683328433 = 0.48952905327069907
+field decay(t = 175.0875): 0.07909112880576431 / 18.180501683328433 = 0.004350327080263746
+field decay(t = 200.10000000000002): 8.387275811451904e-06 / 18.180501683328433 = 4.6133357360226515e-07
+run 0 finished at t = 200.10000000000002 (16008 timesteps)
+  [MPI-Meep #19 Zhang2013OE] T_tot=0.9563 | t_dev=2.58s (+ref=1.90s)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000292115 s
+Working in 2D dimensions.
+Computational cell is 18 x 5 x 0 with resolution 40
+     block, center = (0,0.305,0)
+          size (1e+20,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.0140428 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.735562 after 9 iters
+MPB solved for frequency_1(1.55159,0,0) = 0.645526 after 6 iters
+MPB solved for frequency_1(1.55045,0,0) = 0.645161 after 3 iters
+MPB solved for frequency_1(1.55045,0,0) = 0.645161 after 1 iters
+field decay(t = 20.012500000000003): 1.9582924966559126e-15 / 1.9582924966559126e-15 = 1.0
+field decay(t = 40.025000000000006): 1.1655834383769698e-11 / 1.1655834383769698e-11 = 1.0
+field decay(t = 60.0375): 7.0658488565388565e-06 / 7.0658488565388565e-06 = 1.0
+field decay(t = 80.05000000000001): 0.023522486276140883 / 0.023522486276140883 = 1.0
+field decay(t = 100.0625): 4.308466154676507 / 4.308466154676507 = 1.0
+field decay(t = 120.075): 42.25931658523483 / 42.25931658523483 = 1.0
+field decay(t = 140.0875): 47.991693998715846 / 47.991693998715846 = 1.0
+field decay(t = 160.10000000000002): 22.76008050479639 / 47.991693998715846 = 0.47425040894379356
+field decay(t = 180.1125): 0.6544806675283751 / 47.991693998715846 = 0.013637373741087104
+field decay(t = 200.125): 0.0010145082695476285 / 47.991693998715846 = 2.1139246919993582e-05
+run 0 finished at t = 200.125 (16010 timesteps)
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000301949 s
+Working in 2D dimensions.
+Computational cell is 18 x 5 x 0 with resolution 40
+     block, center = (0,0.305,0)
+          size (1e+20,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (2,-0.305,0)
+          size (14,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+time for set_epsilon = 0.0169121 s
+-----------
+MPB solved for frequency_1(1.83226,0,0) = 0.735562 after 9 iters
+MPB solved for frequency_1(1.55159,0,0) = 0.645526 after 6 iters
+MPB solved for frequency_1(1.55045,0,0) = 0.645161 after 3 iters
+MPB solved for frequency_1(1.55045,0,0) = 0.645161 after 1 iters
+field decay(t = 25.012500000000003): 1.052187679345552e-14 / 1.052187679345552e-14 = 1.0
+field decay(t = 50.025000000000006): 1.2162774729348253e-08 / 1.2162774729348253e-08 = 1.0
+field decay(t = 75.03750000000001): 0.0003977534983066998 / 0.0003977534983066998 = 1.0
+field decay(t = 100.05000000000001): 0.13129224687431285 / 0.13129224687431285 = 1.0
+field decay(t = 125.0625): 0.5115800597045119 / 0.5115800597045119 = 1.0
+field decay(t = 150.07500000000002): 0.5045507215632794 / 0.5115800597045119 = 0.9862595540856447
+field decay(t = 175.0875): 0.13503932627793552 / 0.5115800597045119 = 0.26396518729821894
+field decay(t = 200.10000000000002): 0.00042452696273630706 / 0.5115800597045119 = 0.000829834851228395
+field decay(t = 225.1125): 1.261562794847386e-08 / 0.5115800597045119 = 2.466012446959061e-08
+run 0 finished at t = 225.1125 (18009 timesteps)
+  [MPI-Meep #20 Lu2015OE] T_tot=1.0873 (cross=0.9880) | t_dev=2.79s (+ref=2.44s)
+Saved Part 2A (10 PyMeep MPI-12 FDTD topologies) to suite_20_part2a_meep_mpi.json
+
+Elapsed run time = 226.4154 s
+[3/4] Part 2B: 10 Full-Wave 2D-FDTD Topologies (Ansys Lumerical FDTD)...
+=== Running Part 2B: 10 Full-Wave 2D-FDTD Topologies in Ansys Lumerical FDTD ===
+  [Lum-FDTD #11 Antelius2011OE] eta=0.4065 (5.75s) | DRC=0
+  [Lum-FDTD #12 Roelkens2006OE] eta=0.4441 (6.85s) | DRC=0
+  [Lum-FDTD #13 Tseng2007OE] T_tot=0.3819 (13.12s) | DRC=0
+  [Lum-FDTD #14 MaeseNovo2013OE] T_tot=0.6956 (10.00s) | DRC=0
+  [Lum-FDTD #15 Wang2015OE] lambda_B=1.5495um (4.01s) | DRC=0
+  [Lum-FDTD #16 Bock2010OE] T_swg=0.8584 (3.98s) | DRC=0
+  [Lum-FDTD #17 Bogaerts2012] FSR=23.990nm (42.04s) | DRC=0
+  [Lum-FDTD #18 Xu2008OE] FSR=82.572nm (16.00s) | DRC=0
+  [Lum-FDTD #19 Zhang2013OE] T_tot=0.9553 (4.00s) | DRC=0
+  [Lum-FDTD #20 Lu2015OE] cross=0.9811 (4.01s) | DRC=4
+Saved Part 2B (10 Lumerical FDTD topologies) to suite_20_part2b_lumerical.json
+[4/4] Merging & Validating 20-Topology Paired Suite...
+
+=== ALL 20 AUDITED PAIRED TOPOLOGIES (100% LUMERICAL MODE / FDTD) ===
+ ID             Ref                     Domain    Val_OS   Val_Ref  T_OS_dev_s   T_Ref_s  Rel_Err_pct  DRC_Violations
+  1     Barrios2007           2D Vectorial FEM  1.644810  1.645566    1.401944  2.268669     0.045944               0
+  2   Almeida2004OL           2D Vectorial FEM  1.827228  1.825267    1.975820  2.162651     0.107401               0
+  3       Dai2011OE           2D Vectorial FEM  2.571734  2.572056    1.422532  2.138194     0.012526               0
+  4     Covey2013OE           2D Vectorial FEM  2.248216  2.249854    2.289529  2.365150     0.072800               0
+  5       Dai2006OE           2D Vectorial FEM  2.352273  2.353551    2.025728  2.365316     0.054267               0
+  6    Vlasov2004OE           2D Vectorial FEM  2.270978  2.273283    1.325862  2.236024     0.101416               0
+  7    Bogaerts2012           2D Vectorial FEM  2.444522  2.446000    2.138432  2.369969     0.060431               0
+  8    Fukuda2006OE           2D Vectorial FEM  2.255974  2.255072    2.262330  2.231114     0.040008               4
+  9       Dai2012OE           2D Vectorial FEM  2.631620  2.637033    0.894769  2.151963     0.205262               0
+ 10   Bauters2011OE           2D Vectorial FEM  1.465353  1.457943    2.646976  2.377273     0.508254               0
+ 11  Antelius2011OE 2D Full-Wave FDTD (MPI-12)  0.406609  0.406546    7.755157  5.753967     0.015712               0
+ 12  Roelkens2006OE 2D Full-Wave FDTD (MPI-12)  0.449255  0.444101    8.521256  6.848922     1.160618               0
+ 13     Tseng2007OE 2D Full-Wave FDTD (MPI-12)  0.400056  0.381872   15.289534 13.124861     4.761833               0
+ 14 MaeseNovo2013OE 2D Full-Wave FDTD (MPI-12)  0.694006  0.695614   11.740437  9.997186     0.231252               0
+ 15      Wang2015OE 2D Full-Wave FDTD (MPI-12)  1.550000  1.549514    7.340049  4.006234     0.031348               0
+ 16      Bock2010OE 2D Full-Wave FDTD (MPI-12)  0.858191  0.858357    4.565827  3.979457     0.019405               0
+ 17    Bogaerts2012 2D Full-Wave FDTD (MPI-12) 23.947023 23.990293   74.024595 42.040454     0.180367               0
+ 18        Xu2008OE 2D Full-Wave FDTD (MPI-12) 82.625973 82.571523   28.965359 15.997766     0.065943               0
+ 19     Zhang2013OE 2D Full-Wave FDTD (MPI-12)  0.956286  0.955304    2.583314  3.999376     0.102853               0
+ 20        Lu2015OE 2D Full-Wave FDTD (MPI-12)  0.987968  0.981055    2.788748  4.006734     0.704705               4
+============================================================
+ALL 20 PAIRED TOPOLOGIES COMPLETED: dom 20 dez 2026 09:30:36 -03
+============================================================
