@@ -1,7 +1,7 @@
 # Smart-PhSoC: Open-Source Agentic Framework for MCP-Orchestrated Photonic Integrated Circuit Design
 
 **Author:** Prof. Marcelo E. V. Segatto  
-**Affiliation:** IN-Foton (National Institute of Photonics for Digital Transformation) / Telecommunications Laboratory (LabTel) / Department of Electrical Engineering / Federal University of Espírito Santo (UFES), Vitória, ES, Brazil.
+**Affiliation:** IN-FOTON (National Institute of Photonics for Digital Transformation), Federal University of Espírito Santo (UFES), Vitória, ES, Brazil.
 
 This repository contains the complete, audited open-source codebase, Model Context Protocol (MCP) server, 220 nm SOI PDK knowledge base, **20 strictly paired Ansys Lumerical (`lumapi` & `.fsp`) benchmarks** (10 vectorial FEM + 10 MPI-12 full-wave 2D-FDTD), OS execution scripts, raw telemetry logs, and GDSII layouts accompanying our arXiv preprint. *(Per author policy, the LaTeX manuscript source is intentionally excluded from this repository.)*
 
