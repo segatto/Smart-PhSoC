@@ -1,0 +1,26 @@
+{
+  "benchmark": "B1_Slot_Waveguide_FEM_vs_Lumerical_MODE",
+  "geometry_um": {
+    "w_rail": 0.22,
+    "w_slot": 0.1,
+    "h_core": 0.22,
+    "w_sim": 2.6,
+    "h_sim": 2.0,
+    "n_clad": 1.333
+  },
+  "dispersion_10nm": {
+    "neff_femwell_1550": 1.6452210771021996,
+    "neff_lumerical_1550": 1.6459620614241777,
+    "mean_rel_err_pct": 0.04433473860290815,
+    "max_rel_err_pct": 0.08626378199588308,
+    "t_femwell_s": 14.342698203865439,
+    "t_lumerical_s": 33.50775853265077
+  },
+  "mesh_convergence_2p5nm": {
+    "neff_femwell": 1.6444471731377226,
+    "neff_lumerical": 1.6430151607587782,
+    "rel_err_pct": 0.08715758765628681,
+    "t_femwell_s": 13.236747289076447,
+    "t_lumerical_s": 2.4752770359627903
+  }
+}

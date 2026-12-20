@@ -1,0 +1,58 @@
+{
+  "pdk_name": "Smart-PhSoC Generic 220nm SOI Reference PDK",
+  "version": "2.0.0",
+  "platform": "Silicon-on-Insulator (SOI)",
+  "layer_stack": {
+    "si_core_thickness_nm": 220.0,
+    "box_sio2_thickness_nm": 2000.0,
+    "top_cladding_default": "SiO2_or_Water_Analyte",
+    "gds_layers": {
+      "WG_SI_FULL_ETCH": [1, 0],
+      "WG_SI_SHALLOW_ETCH_70NM": [2, 0],
+      "HEATER_TIN": [11, 0],
+      "METAL_PAD": [12, 0],
+      "FLOORPLAN": [99, 0]
+    }
+  },
+  "drc_rules": {
+    "grid_nm": 1.0,
+    "min_width_si_nm": 100.0,
+    "min_space_si_nm": 100.0,
+    "min_bend_radius_um": 5.0,
+    "min_slot_width_nm": 80.0
+  },
+  "dispersion_models": {
+    "Si_Sellmeier_um": {
+      "source": "Salzberg & Villa (1957) / Palik (1985)",
+      "B1": 10.6684293,
+      "C1_sq": 0.0909121907,
+      "B2": 0.0030434748,
+      "C2_sq": 1.28766018,
+      "B3": 1.54133408,
+      "C3_sq": 1218816.0,
+      "valid_range_um": [1.2, 2.0]
+    },
+    "SiO2_Sellmeier_um": {
+      "source": "Malitson (1965)",
+      "B1": 0.6961663,
+      "C1_sq": 0.004679148,
+      "B2": 0.4079426,
+      "C2_sq": 0.013512063,
+      "B3": 0.8974794,
+      "C3_sq": 97.9340025,
+      "valid_range_um": [0.21, 3.71]
+    },
+    "Water_1550nm": {
+      "source": "Hale & Querry (1973)",
+      "n_1550": 1.3330
+    }
+  },
+  "numerical_guardrails": {
+    "fem_max_mesh_core_nm": 20.0,
+    "fem_slot_recommended_mesh_nm": 10.0,
+    "fdtd_min_resolution_px_per_um": 30,
+    "fdtd_swg_min_resolution_px_per_um": 50,
+    "fdtd_min_pml_um": 1.0,
+    "neff_physical_bounds_soi_1550": [1.30, 3.48]
+  }
+}

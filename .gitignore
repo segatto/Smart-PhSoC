@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.tex
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+*_p0.log
+tmp_*.fsp

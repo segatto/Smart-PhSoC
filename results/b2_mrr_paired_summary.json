@@ -1,0 +1,30 @@
+{
+  "benchmark": "B2_MRR_2D_FDTD_PyMeep_vs_Lumerical",
+  "geometry_um": {
+    "R": 5.0,
+    "w_wg": 0.45,
+    "gap": 0.14,
+    "n_core": 2.84,
+    "n_clad": 1.444,
+    "dx_um": 0.02,
+    "sim_time_fs": 4500.0
+  },
+  "pymeep": {
+    "center_res_nm": 1548.886737657309,
+    "fsr_nm": 23.94702268323884,
+    "er_db": 21.236278849594505,
+    "time_s": 376.6643822961487,
+    "rss_mb": 246.921875
+  },
+  "lumerical": {
+    "center_res_nm": 1548.2500000000002,
+    "fsr_nm": 23.937499999999943,
+    "er_db": 24.095150284785408,
+    "time_s": 50.388564930763096
+  },
+  "comparison": {
+    "res_shift_nm": 0.6367376573086858,
+    "res_rel_err_pct": 0.04112628175738322,
+    "fsr_rel_err_pct": 0.03978144434003255
+  }
+}

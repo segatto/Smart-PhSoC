@@ -1,0 +1,154 @@
+{
+  "pdk_version": "2.0.0",
+  "total_wall_s": 6.726,
+  "self_healing_traces": [
+    {
+      "case_id": "SH-01",
+      "domain": "FEM Modal Solver (Slot Waveguide)",
+      "steps": [
+        {
+          "turn": 1,
+          "action": "solve_slot_fem",
+          "input": {
+            "w_rail_nm": 220.0,
+            "w_slot_nm": 100.0,
+            "h_core_nm": 220.0,
+            "wavelength_um": 1.55,
+            "n_clad": 1.333,
+            "mesh_core_nm": 35.0
+          },
+          "output": {
+            "status": "GUARDRAIL_REJECTED",
+            "diagnostic": "Requested core mesh (35.0 nm) exceeds PDK guardrail (20.0 nm) for sub-wavelength slot confinement.",
+            "suggested_action": "Refine mesh_core_nm <= 10.0 nm.",
+            "elapsed_s": 0.0001
+          }
+        },
+        {
+          "turn": 2,
+          "action": "solve_slot_fem",
+          "input": {
+            "w_rail_nm": 220.0,
+            "w_slot_nm": 100.0,
+            "h_core_nm": 220.0,
+            "wavelength_um": 1.55,
+            "n_clad": 1.333,
+            "mesh_core_nm": 10.0
+          },
+          "output": {
+            "status": "OK",
+            "neff_te0": 1.645518,
+            "n_si": 3.477724,
+            "n_sio2": 1.444024,
+            "mesh_nodes": 5665,
+            "elapsed_s": 1.2112
+          }
+        }
+      ],
+      "recovered": true
+    },
+    {
+      "case_id": "SH-02",
+      "domain": "Schema Anti-Hallucination Guard",
+      "steps": [
+        {
+          "turn": 1,
+          "action": "solve_slot_fem",
+          "input": {
+            "w_rail_nm": 40.0,
+            "w_slot_nm": 100.0,
+            "h_core_nm": 220.0,
+            "wavelength_um": 5.5,
+            "n_clad": 1.333,
+            "mesh_core_nm": 12.0
+          },
+          "output": {
+            "status": "SCHEMA_ERROR",
+            "diagnostic": "Input parameter schema violation: [{'type': 'greater_than_equal', 'loc': ('w_rail_nm',), 'msg': 'Input should be greater than or equal to 100', 'input': 40.0, 'ctx': {'ge': 100.0}, 'url': 'https://errors.pydantic.dev/2.13/v/greater_than_equal'}, {'type': 'less_than_equal', 'loc': ('wavelength_um',), 'msg': 'Input should be less than or equal to 2', 'input': 5.5, 'ctx': {'le': 2.0}, 'url': 'https://errors.pydantic.dev/2.13/v/less_than_equal'}]",
+            "suggested_action": "Clamp geometric/wavelength parameters within SOI 220nm PDK bounds.",
+            "elapsed_s": 0.0001
+          }
+        },
+        {
+          "turn": 2,
+          "action": "solve_slot_fem",
+          "input": {
+            "w_rail_nm": 220.0,
+            "w_slot_nm": 100.0,
+            "h_core_nm": 220.0,
+            "wavelength_um": 1.55,
+            "n_clad": 1.333,
+            "mesh_core_nm": 12.0
+          },
+          "output": {
+            "status": "OK",
+            "neff_te0": 1.645535,
+            "n_si": 3.477724,
+            "n_sio2": 1.444024,
+            "mesh_nodes": 5092,
+            "elapsed_s": 0.7929
+          }
+        }
+      ],
+      "recovered": true
+    },
+    {
+      "case_id": "SH-03",
+      "domain": "Parametric Layout + KLayout C++ DRC",
+      "steps": [
+        {
+          "turn": 1,
+          "action": "generate_layout_and_drc",
+          "input": {
+            "component_type": "ring_single",
+            "width_nm": 450.0,
+            "gap_nm": 70.0,
+            "radius_um": 3.5,
+            "output_gds": "/home/segatto/Projetos/Smart-PhSoC/telemetry_logs/sh03_attempt1_fail.gds"
+          },
+          "output": {
+            "status": "DRC_VIOLATION",
+            "gds_path": "/home/segatto/Projetos/Smart-PhSoC/telemetry_logs/sh03_attempt1_fail.gds",
+            "width_violations": 0,
+            "space_violations": 11,
+            "bend_radius_violations": 1,
+            "diagnostic": "KLayout DRC failed with 12 violation(s): width=0 (<100.0nm), space=11 (<100.0nm), bend_radius=1 (<5.0um).",
+            "suggested_action": "Enforce width_nm >= 100.0, gap_nm >= 100.0, radius_um >= 5.0.",
+            "elapsed_s": 0.6173
+          }
+        },
+        {
+          "turn": 2,
+          "action": "generate_layout_and_drc",
+          "input": {
+            "component_type": "ring_single",
+            "width_nm": 450.0,
+            "gap_nm": 180.0,
+            "radius_um": 10.0,
+            "output_gds": "/home/segatto/Projetos/Smart-PhSoC/telemetry_logs/sh03_attempt2_clean.gds"
+          },
+          "output": {
+            "status": "DRC_CLEAN",
+            "gds_path": "/home/segatto/Projetos/Smart-PhSoC/telemetry_logs/sh03_attempt2_clean.gds",
+            "width_violations": 0,
+            "space_violations": 0,
+            "bend_radius_violations": 0,
+            "dbu_um": 0.001,
+            "elapsed_s": 0.0144
+          }
+        }
+      ],
+      "recovered": true
+    }
+  ],
+  "reliability_stats": {
+    "nominal_total": 14,
+    "nominal_first_pass_ok": 14,
+    "nominal_first_pass_rate_pct": 100.0,
+    "faulty_injected_total": 6,
+    "faulty_caught_by_guardrails": 6,
+    "fault_detection_rate_pct": 100.0,
+    "self_healing_cases_recovered": 3,
+    "self_healing_cases_total": 3
+  }
+}
