@@ -43,7 +43,7 @@
       "valid_range_um": [0.21, 3.71]
     },
     "Water_1550nm": {
-      "source": "Hale & Querry (1973)",
+      "source": "Nominal aqueous analyte for SOI slot biosensors (Barrios et al., 2007)",
       "n_1550": 1.3330
     }
   },
