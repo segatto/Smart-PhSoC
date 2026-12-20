@@ -1,0 +1,526 @@
+Using MPI version 4.1, 12 processes
+=== Stage 4 (Unified MZI-SWG Node, ZERO RINGS): Full-Wave 4-Wavelength FDTD (PyMeep MPI-12) ===
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.0116408 s
+Working in 2D dimensions.
+Computational cell is 75.15 x 18 x 0 with resolution 40
+     block, center = (-32.96,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.72,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.48,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.24,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.76,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.52,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.28,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.04,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-30.8,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 188 objects not shown)...
+time for set_epsilon = 56.8949 s
+-----------
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+MPB solved for frequency_1(1.83846,0,0) = 0.722651 after 10 iters
+MPB solved for frequency_1(1.60598,0,0) = 0.64784 after 7 iters
+MPB solved for frequency_1(1.60443,0,0) = 0.647344 after 5 iters
+MPB solved for frequency_1(1.60443,0,0) = 0.647344 after 1 iters
+on time step 879 (time=10.9875), 0.0045518 s/step
+on time step 1775 (time=22.1875), 0.00446765 s/step
+on time step 2671 (time=33.3875), 0.00446746 s/step
+on time step 3567 (time=44.5875), 0.0044686 s/step
+on time step 4462 (time=55.775), 0.00447169 s/step
+on time step 5357 (time=66.9625), 0.00447206 s/step
+on time step 6252 (time=78.15), 0.00446949 s/step
+on time step 7147 (time=89.3375), 0.00447046 s/step
+field decay(t = 100.05000000000001): 1.6535609922960242e-167 / 1.6535609922960242e-167 = 1.0
+on time step 8043 (time=100.538), 0.00446758 s/step
+on time step 8939 (time=111.738), 0.0044665 s/step
+on time step 9835 (time=122.938), 0.00446776 s/step
+field decay(t = 125.0625): 6.642880289110421e-19 / 6.642880289110421e-19 = 1.0
+on time step 10731 (time=134.138), 0.00446654 s/step
+on time step 11627 (time=145.338), 0.0044679 s/step
+field decay(t = 150.07500000000002): 4.128655357637326e-15 / 4.128655357637326e-15 = 1.0
+on time step 12523 (time=156.538), 0.00446702 s/step
+on time step 13419 (time=167.738), 0.0044675 s/step
+field decay(t = 175.0875): 2.1165900758154693e-13 / 2.1165900758154693e-13 = 1.0
+on time step 14315 (time=178.938), 0.00446703 s/step
+on time step 15211 (time=190.138), 0.00446785 s/step
+field decay(t = 200.10000000000002): 5.995479689552868e-12 / 5.995479689552868e-12 = 1.0
+on time step 16107 (time=201.338), 0.00446731 s/step
+on time step 17003 (time=212.538), 0.00446689 s/step
+on time step 17899 (time=223.738), 0.00446818 s/step
+field decay(t = 225.1125): 4.864182446999782e-11 / 4.864182446999782e-11 = 1.0
+on time step 18795 (time=234.938), 0.00446837 s/step
+on time step 19691 (time=246.138), 0.00446843 s/step
+field decay(t = 250.125): 6.857710607253643e-09 / 6.857710607253643e-09 = 1.0
+on time step 20587 (time=257.338), 0.00446682 s/step
+on time step 21483 (time=268.538), 0.00446735 s/step
+field decay(t = 275.1375): 1.9071020582146077e-08 / 1.9071020582146077e-08 = 1.0
+on time step 22379 (time=279.738), 0.00446686 s/step
+on time step 23275 (time=290.938), 0.00446701 s/step
+field decay(t = 300.15000000000003): 1.3920794839077242e-09 / 1.9071020582146077e-08 = 0.07299449328951814
+on time step 24171 (time=302.137), 0.00446793 s/step
+on time step 25067 (time=313.338), 0.00446708 s/step
+on time step 25963 (time=324.538), 0.00446603 s/step
+field decay(t = 325.1625): 1.0237902679030901e-08 / 1.9071020582146077e-08 = 0.5368303513140471
+on time step 26859 (time=335.738), 0.00446656 s/step
+on time step 27755 (time=346.938), 0.00446637 s/step
+field decay(t = 350.175): 2.373290231644516e-09 / 1.9071020582146077e-08 = 0.12444484664162885
+on time step 28651 (time=358.138), 0.00446586 s/step
+on time step 29547 (time=369.338), 0.00446635 s/step
+field decay(t = 375.1875): 8.202372547270597e-13 / 1.9071020582146077e-08 = 4.300961509605574e-05
+run 0 finished at t = 375.1875 (30015 timesteps)
+  Selected wavelength: lambda = 1469.41 nm -> Lower Port (Odd)
+  Selected wavelength: lambda = 1491.37 nm -> Upper Port (Even)
+  Selected wavelength: lambda = 1512.57 nm -> Lower Port (Odd)
+  Selected wavelength: lambda = 1535.86 nm -> Upper Port (Even)
+  Running CW MZI-SWG full-wave FDTD 1/4 at 1469.41 nm (Lower Port (Odd))...
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.00555765 s
+Working in 2D dimensions.
+Computational cell is 75.15 x 18 x 0 with resolution 40
+     block, center = (-32.96,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.72,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.48,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.24,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.76,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.52,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.28,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.04,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-30.8,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 188 objects not shown)...
+time for set_epsilon = 57.1042 s
+-----------
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+MPB solved for frequency_1(1.93275,0,0) = 0.753275 after 10 iters
+MPB solved for frequency_1(1.70936,0,0) = 0.680984 after 11 iters
+MPB solved for frequency_1(1.708,0,0) = 0.680546 after 5 iters
+MPB solved for frequency_1(1.708,0,0) = 0.680546 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=260.0)
+Meep progress: 11.05/260.0 = 4.2% done in 4.0s, 90.2s to go
+on time step 884 (time=11.05), 0.00452704 s/step
+Meep progress: 22.3/260.0 = 8.6% done in 8.0s, 85.3s to go
+on time step 1784 (time=22.3), 0.00444562 s/step
+Meep progress: 33.550000000000004/260.0 = 12.9% done in 12.0s, 81.0s to go
+on time step 2684 (time=33.55), 0.00444523 s/step
+Meep progress: 44.800000000000004/260.0 = 17.2% done in 16.0s, 76.9s to go
+on time step 3584 (time=44.8), 0.00444618 s/step
+Meep progress: 56.050000000000004/260.0 = 21.6% done in 20.0s, 72.8s to go
+on time step 4484 (time=56.05), 0.00444447 s/step
+Meep progress: 67.3/260.0 = 25.9% done in 24.0s, 68.7s to go
+on time step 5384 (time=67.3), 0.00444459 s/step
+Meep progress: 78.55000000000001/260.0 = 30.2% done in 28.0s, 64.7s to go
+on time step 6284 (time=78.55), 0.00444545 s/step
+Meep progress: 89.80000000000001/260.0 = 34.5% done in 32.0s, 60.7s to go
+on time step 7184 (time=89.8), 0.00444724 s/step
+Meep progress: 101.05000000000001/260.0 = 38.9% done in 36.0s, 56.6s to go
+on time step 8084 (time=101.05), 0.00444547 s/step
+Meep progress: 112.30000000000001/260.0 = 43.2% done in 40.0s, 52.6s to go
+on time step 8984 (time=112.3), 0.0044455 s/step
+Meep progress: 123.55000000000001/260.0 = 47.5% done in 44.0s, 48.6s to go
+on time step 9884 (time=123.55), 0.0044452 s/step
+Meep progress: 134.8/260.0 = 51.8% done in 48.0s, 44.6s to go
+on time step 10784 (time=134.8), 0.00444455 s/step
+Meep progress: 146.05/260.0 = 56.2% done in 52.0s, 40.6s to go
+on time step 11684 (time=146.05), 0.00444534 s/step
+Meep progress: 157.3125/260.0 = 60.5% done in 56.0s, 36.6s to go
+on time step 12585 (time=157.312), 0.00444396 s/step
+Meep progress: 168.5625/260.0 = 64.8% done in 60.0s, 32.6s to go
+on time step 13485 (time=168.562), 0.00444447 s/step
+Meep progress: 179.8125/260.0 = 69.2% done in 64.0s, 28.5s to go
+on time step 14385 (time=179.812), 0.00444616 s/step
+Meep progress: 191.07500000000002/260.0 = 73.5% done in 68.0s, 24.5s to go
+on time step 15286 (time=191.075), 0.00444432 s/step
+Meep progress: 202.3375/260.0 = 77.8% done in 72.0s, 20.5s to go
+on time step 16187 (time=202.338), 0.00444447 s/step
+Meep progress: 213.5875/260.0 = 82.1% done in 76.0s, 16.5s to go
+on time step 17087 (time=213.588), 0.00444618 s/step
+Meep progress: 224.8375/260.0 = 86.5% done in 80.0s, 12.5s to go
+on time step 17987 (time=224.838), 0.00444547 s/step
+Meep progress: 236.0875/260.0 = 90.8% done in 84.0s, 8.5s to go
+on time step 18887 (time=236.088), 0.0044445 s/step
+Meep progress: 247.275/260.0 = 95.1% done in 88.0s, 4.5s to go
+on time step 19782 (time=247.275), 0.00447185 s/step
+Meep progress: 258.46250000000003/260.0 = 99.4% done in 92.0s, 0.5s to go
+on time step 20677 (time=258.463), 0.00447285 s/step
+run 0 finished at t = 260.0 (20800 timesteps)
+  Running CW MZI-SWG full-wave FDTD 2/4 at 1491.37 nm (Upper Port (Even))...
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.0057867 s
+Working in 2D dimensions.
+Computational cell is 75.15 x 18 x 0 with resolution 40
+     block, center = (-32.96,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.72,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.48,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.24,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.76,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.52,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.28,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.04,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-30.8,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 188 objects not shown)...
+time for set_epsilon = 56.8755 s
+-----------
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+MPB solved for frequency_1(1.90428,0,0) = 0.744014 after 10 iters
+MPB solved for frequency_1(1.67822,0,0) = 0.670978 after 9 iters
+MPB solved for frequency_1(1.6768,0,0) = 0.670523 after 5 iters
+MPB solved for frequency_1(1.6768,0,0) = 0.670523 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=260.0)
+Meep progress: 11.0/260.0 = 4.2% done in 4.0s, 90.6s to go
+on time step 880 (time=11), 0.00454825 s/step
+Meep progress: 22.200000000000003/260.0 = 8.5% done in 8.0s, 85.7s to go
+on time step 1776 (time=22.2), 0.00446492 s/step
+Meep progress: 33.4/260.0 = 12.8% done in 12.0s, 81.4s to go
+on time step 2672 (time=33.4), 0.00446638 s/step
+Meep progress: 44.6/260.0 = 17.2% done in 16.0s, 77.3s to go
+on time step 3568 (time=44.6), 0.00446517 s/step
+Meep progress: 55.800000000000004/260.0 = 21.5% done in 20.0s, 73.2s to go
+on time step 4464 (time=55.8), 0.00446712 s/step
+Meep progress: 67.0/260.0 = 25.8% done in 24.0s, 69.2s to go
+on time step 5360 (time=67), 0.00446479 s/step
+Meep progress: 78.2/260.0 = 30.1% done in 28.0s, 65.1s to go
+on time step 6256 (time=78.2), 0.00446462 s/step
+Meep progress: 89.4/260.0 = 34.4% done in 32.0s, 61.1s to go
+on time step 7152 (time=89.4), 0.00446611 s/step
+Meep progress: 100.60000000000001/260.0 = 38.7% done in 36.0s, 57.1s to go
+on time step 8048 (time=100.6), 0.0044691 s/step
+Meep progress: 111.825/260.0 = 43.0% done in 40.0s, 53.0s to go
+on time step 8946 (time=111.825), 0.00445674 s/step
+Meep progress: 123.11250000000001/260.0 = 47.4% done in 44.0s, 48.9s to go
+on time step 9849 (time=123.113), 0.00443203 s/step
+Meep progress: 134.4/260.0 = 51.7% done in 48.0s, 44.9s to go
+on time step 10752 (time=134.4), 0.00443254 s/step
+Meep progress: 145.6875/260.0 = 56.0% done in 52.0s, 40.8s to go
+on time step 11655 (time=145.688), 0.00443252 s/step
+Meep progress: 156.97500000000002/260.0 = 60.4% done in 56.0s, 36.8s to go
+on time step 12558 (time=156.975), 0.00443183 s/step
+Meep progress: 168.26250000000002/260.0 = 64.7% done in 60.0s, 32.7s to go
+on time step 13461 (time=168.263), 0.00443297 s/step
+Meep progress: 179.55/260.0 = 69.1% done in 64.0s, 28.7s to go
+on time step 14364 (time=179.55), 0.00443219 s/step
+Meep progress: 190.76250000000002/260.0 = 73.4% done in 68.0s, 24.7s to go
+on time step 15261 (time=190.763), 0.00446422 s/step
+Meep progress: 201.9625/260.0 = 77.7% done in 72.0s, 20.7s to go
+on time step 16157 (time=201.963), 0.00446925 s/step
+Meep progress: 213.16250000000002/260.0 = 82.0% done in 76.0s, 16.7s to go
+on time step 17053 (time=213.163), 0.00446782 s/step
+Meep progress: 224.3625/260.0 = 86.3% done in 80.0s, 12.7s to go
+on time step 17949 (time=224.363), 0.00446791 s/step
+Meep progress: 235.5625/260.0 = 90.6% done in 84.1s, 8.7s to go
+on time step 18845 (time=235.562), 0.00446736 s/step
+Meep progress: 246.76250000000002/260.0 = 94.9% done in 88.1s, 4.7s to go
+on time step 19741 (time=246.763), 0.0044679 s/step
+Meep progress: 257.96250000000003/260.0 = 99.2% done in 92.1s, 0.7s to go
+on time step 20637 (time=257.963), 0.00446723 s/step
+run 0 finished at t = 260.0 (20800 timesteps)
+  Running CW MZI-SWG full-wave FDTD 3/4 at 1512.57 nm (Lower Port (Odd))...
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.00574392 s
+Working in 2D dimensions.
+Computational cell is 75.15 x 18 x 0 with resolution 40
+     block, center = (-32.96,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.72,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.48,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.24,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.76,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.52,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.28,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.04,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-30.8,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 188 objects not shown)...
+time for set_epsilon = 56.9112 s
+-----------
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+MPB solved for frequency_1(1.8776,0,0) = 0.735344 after 10 iters
+MPB solved for frequency_1(1.64897,0,0) = 0.661598 after 8 iters
+MPB solved for frequency_1(1.6475,0,0) = 0.661126 after 5 iters
+MPB solved for frequency_1(1.6475,0,0) = 0.661126 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=260.0)
+Meep progress: 11.012500000000001/260.0 = 4.2% done in 4.0s, 90.5s to go
+on time step 881 (time=11.0125), 0.00454208 s/step
+Meep progress: 22.2375/260.0 = 8.6% done in 8.0s, 85.6s to go
+on time step 1779 (time=22.2375), 0.00445703 s/step
+Meep progress: 33.4375/260.0 = 12.9% done in 12.0s, 81.4s to go
+on time step 2675 (time=33.4375), 0.00446877 s/step
+Meep progress: 44.6625/260.0 = 17.2% done in 16.0s, 77.2s to go
+on time step 3573 (time=44.6625), 0.00445717 s/step
+Meep progress: 55.8875/260.0 = 21.5% done in 20.0s, 73.1s to go
+on time step 4471 (time=55.8875), 0.00445721 s/step
+Meep progress: 67.1125/260.0 = 25.8% done in 24.0s, 69.0s to go
+on time step 5369 (time=67.1125), 0.00445729 s/step
+Meep progress: 78.35000000000001/260.0 = 30.1% done in 28.0s, 65.0s to go
+on time step 6268 (time=78.35), 0.00445311 s/step
+Meep progress: 89.625/260.0 = 34.5% done in 32.0s, 60.9s to go
+on time step 7170 (time=89.625), 0.00443632 s/step
+Meep progress: 100.8875/260.0 = 38.8% done in 36.0s, 56.8s to go
+on time step 8071 (time=100.888), 0.00444416 s/step
+Meep progress: 112.125/260.0 = 43.1% done in 40.0s, 52.8s to go
+on time step 8970 (time=112.125), 0.0044532 s/step
+Meep progress: 123.36250000000001/260.0 = 47.4% done in 44.0s, 48.8s to go
+on time step 9869 (time=123.363), 0.00445251 s/step
+Meep progress: 134.6/260.0 = 51.8% done in 48.0s, 44.8s to go
+on time step 10768 (time=134.6), 0.00445217 s/step
+Meep progress: 145.8375/260.0 = 56.1% done in 52.0s, 40.7s to go
+on time step 11667 (time=145.838), 0.00445341 s/step
+Meep progress: 157.07500000000002/260.0 = 60.4% done in 56.0s, 36.7s to go
+on time step 12566 (time=157.075), 0.00445393 s/step
+Meep progress: 168.3125/260.0 = 64.7% done in 60.0s, 32.7s to go
+on time step 13465 (time=168.312), 0.00445327 s/step
+Meep progress: 179.53750000000002/260.0 = 69.1% done in 64.0s, 28.7s to go
+on time step 14363 (time=179.538), 0.0044551 s/step
+Meep progress: 190.775/260.0 = 73.4% done in 68.1s, 24.7s to go
+on time step 15262 (time=190.775), 0.00445426 s/step
+Meep progress: 202.01250000000002/260.0 = 77.7% done in 72.1s, 20.7s to go
+on time step 16161 (time=202.013), 0.0044537 s/step
+Meep progress: 213.25/260.0 = 82.0% done in 76.1s, 16.7s to go
+on time step 17060 (time=213.25), 0.00445384 s/step
+Meep progress: 224.4875/260.0 = 86.3% done in 80.1s, 12.7s to go
+on time step 17959 (time=224.488), 0.00445325 s/step
+Meep progress: 235.72500000000002/260.0 = 90.7% done in 84.1s, 8.7s to go
+on time step 18858 (time=235.725), 0.00445275 s/step
+Meep progress: 246.97500000000002/260.0 = 95.0% done in 88.1s, 4.6s to go
+on time step 19758 (time=246.975), 0.00444599 s/step
+Meep progress: 258.225/260.0 = 99.3% done in 92.1s, 0.6s to go
+on time step 20658 (time=258.225), 0.00444642 s/step
+run 0 finished at t = 260.0 (20800 timesteps)
+  Running CW MZI-SWG full-wave FDTD 4/4 at 1535.86 nm (Upper Port (Even))...
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.00569479 s
+Working in 2D dimensions.
+Computational cell is 75.15 x 18 x 0 with resolution 40
+     block, center = (-32.96,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.72,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.48,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32.24,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-32,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.76,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.52,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.28,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-31.04,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     block, center = (-30.8,-4.8,0)
+          size (0.12,3.6,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 188 objects not shown)...
+time for set_epsilon = 57.3221 s
+-----------
+Warning: grid volume is not an integer number of pixels; cell size will be rounded to nearest pixel.
+MPB solved for frequency_1(1.84913,0,0) = 0.72611 after 10 iters
+MPB solved for frequency_1(1.61772,0,0) = 0.651593 after 7 iters
+MPB solved for frequency_1(1.61619,0,0) = 0.651103 after 5 iters
+MPB solved for frequency_1(1.61619,0,0) = 0.651103 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=260.0)
+Meep progress: 11.025/260.0 = 4.2% done in 4.0s, 90.3s to go
+on time step 882 (time=11.025), 0.00453547 s/step
+Meep progress: 22.262500000000003/260.0 = 8.6% done in 8.0s, 85.5s to go
+on time step 1781 (time=22.2625), 0.0044508 s/step
+Meep progress: 33.5/260.0 = 12.9% done in 12.0s, 81.2s to go
+on time step 2680 (time=33.5), 0.00445055 s/step
+Meep progress: 44.737500000000004/260.0 = 17.2% done in 16.0s, 77.0s to go
+on time step 3579 (time=44.7375), 0.00445022 s/step
+Meep progress: 55.975/260.0 = 21.5% done in 20.0s, 72.9s to go
+on time step 4478 (time=55.975), 0.00444974 s/step
+Meep progress: 67.2125/260.0 = 25.9% done in 24.0s, 68.9s to go
+on time step 5377 (time=67.2125), 0.00444955 s/step
+Meep progress: 78.45/260.0 = 30.2% done in 28.0s, 64.8s to go
+on time step 6276 (time=78.45), 0.00445046 s/step
+Meep progress: 89.6875/260.0 = 34.5% done in 32.0s, 60.8s to go
+on time step 7175 (time=89.6875), 0.00445053 s/step
+Meep progress: 100.92500000000001/260.0 = 38.8% done in 36.0s, 56.8s to go
+on time step 8074 (time=100.925), 0.00445142 s/step
+Meep progress: 112.16250000000001/260.0 = 43.1% done in 40.0s, 52.7s to go
+on time step 8973 (time=112.163), 0.00444992 s/step
+Meep progress: 123.4/260.0 = 47.5% done in 44.0s, 48.7s to go
+on time step 9872 (time=123.4), 0.00445067 s/step
+Meep progress: 134.63750000000002/260.0 = 51.8% done in 48.0s, 44.7s to go
+on time step 10771 (time=134.638), 0.00445123 s/step
+Meep progress: 145.875/260.0 = 56.1% done in 52.0s, 40.7s to go
+on time step 11670 (time=145.875), 0.00444981 s/step
+Meep progress: 157.125/260.0 = 60.4% done in 56.0s, 36.7s to go
+on time step 12570 (time=157.125), 0.00444878 s/step
+Meep progress: 168.425/260.0 = 64.8% done in 60.0s, 32.6s to go
+on time step 13474 (time=168.425), 0.00442646 s/step
+Meep progress: 179.76250000000002/260.0 = 69.1% done in 64.0s, 28.6s to go
+on time step 14381 (time=179.763), 0.00441382 s/step
+Meep progress: 191.10000000000002/260.0 = 73.5% done in 68.0s, 24.5s to go
+on time step 15288 (time=191.1), 0.0044126 s/step
+Meep progress: 202.4375/260.0 = 77.9% done in 72.0s, 20.5s to go
+on time step 16195 (time=202.438), 0.00441286 s/step
+Meep progress: 213.775/260.0 = 82.2% done in 76.0s, 16.4s to go
+on time step 17102 (time=213.775), 0.00441309 s/step
+Meep progress: 225.1125/260.0 = 86.6% done in 80.0s, 12.4s to go
+on time step 18009 (time=225.113), 0.00441278 s/step
+Meep progress: 236.45000000000002/260.0 = 90.9% done in 84.0s, 8.4s to go
+on time step 18916 (time=236.45), 0.00441282 s/step
+Meep progress: 247.78750000000002/260.0 = 95.3% done in 88.0s, 4.3s to go
+on time step 19823 (time=247.788), 0.00441188 s/step
+Meep progress: 259.125/260.0 = 99.7% done in 92.0s, 0.3s to go
+on time step 20730 (time=259.125), 0.0044115 s/step
+run 0 finished at t = 260.0 (20800 timesteps)
+Saved unified MZI-SWG 4-wavelength routing maps in 790.6 s!
+
+Elapsed run time = 790.6086 s
