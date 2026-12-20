@@ -80,7 +80,17 @@ def plot_fig6_swg_mmi():
     vmax = float(np.percentile(np.abs(hz), 99.0))
     fig, ax = create_ieee_figure()
     im = ax.imshow(hz, extent=ext, origin="lower", cmap="RdBu_r", vmin=-vmax, vmax=vmax, aspect="auto")
-    ax.contour(eps, levels=[5.0], extent=ext, origin="lower", colors="#222222", linewidths=0.45)
+    # Draw crisp dark contours ONLY on input/output waveguides and tapers (|x| > 11.05 um),
+    # and a clean outer boundary + subtle shading for the 92-tooth SWG core so dense teeth
+    # do not obscure the self-imaging Hz field inside the MMI.
+    xs = np.linspace(ext[0], ext[1], eps.shape[1])
+    eps_io = np.where(np.abs(xs)[None, :] > 11.05, eps, 1.444**2)
+    ax.contour(eps_io, levels=[5.0], extent=ext, origin="lower", colors="#222222", linewidths=0.65)
+    # Subtle gray tint showing the 92-tooth SWG silicon regions without hiding the field
+    swg_mask = np.where((np.abs(xs)[None, :] <= 11.05) & (eps > 5.0), 1.0, np.nan)
+    ax.imshow(swg_mask, extent=ext, origin="lower", cmap="Greys", vmin=0.0, vmax=2.5, alpha=0.14, aspect="auto", interpolation="nearest")
+    from matplotlib.patches import Rectangle
+    ax.add_patch(Rectangle((-11.04, -1.80), 22.08, 3.60, fill=False, edgecolor="#222222", lw=0.65, ls="--"))
     ax.set_xlabel(r"$x$ ($\mu$m)")
     ax.set_ylabel(r"$y$ ($\mu$m)")
     set_ieee_limits(ax, xlim=(-15.0, 15.0), ylim=(-3.0, 3.0), num_xticks=7, num_yticks=5)
