@@ -1,0 +1,17 @@
+{
+  "delay_wg_ng": {
+    "neff_fem": 2.4465499804400928,
+    "ng_fem": 4.1953682086500255,
+    "t_fem_s": 3.3795257676392794,
+    "neff_lum": 2.4480768353351516,
+    "ng_lum": 4.1986066142463745,
+    "t_lum_s": 14.472242699936032
+  },
+  "lumerical_swg_mmi": {
+    "t_lumerical_fdtd_s": 23.495423863176256,
+    "mean_el_db": 0.40211973266466167,
+    "mean_imb_db": 0.1198279904523232,
+    "mean_phase_diff_deg": -92.47364423434358,
+    "fsp_file": "/home/segatto/Projetos/Smart-PhSoC/results/case_study_fft16/case_study_swg_mmi2x2_opt.fsp"
+  }
+}

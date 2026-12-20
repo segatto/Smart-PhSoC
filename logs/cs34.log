@@ -1,0 +1,292 @@
+=== Case Study Stage 3: 16-Ch ITU-T Optical FFT/DEMUX (JAX Optimization + Lumerical Comparison + GDSII/DRC) ===
+  [JAX Calibration] 15 phase trims calibrated in 573.8 ms
+  [Smart-PhSoC 16-Ch ITU-T] Mean IL = 3.16 dB | Mean Xtalk = -33.40 dB (Worst = -32.02 dB)
+  [Lumerical   16-Ch ITU-T] Mean IL = 3.20 dB | Mean Xtalk = -33.25 dB (Worst = -31.61 dB)
+  [KLayout C++ DRC] {'swg_mmi2x2': {'width_violations': 0, 'space_violations': 0, 'total': 0}, 'fft_16ch_chip': {'width_violations': 0, 'space_violations': 0, 'total': 0}}
+Saved 16-channel ITU-T FFT/DEMUX paired summary!
+Using MPI version 4.1, 12 processes
+=== Stage 4: Full-Wave 4-Wavelength Port-Routing FDTD (PyMeep MPI-12) ===
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000645581 s
+Working in 2D dimensions.
+Computational cell is 30 x 12 x 0 with resolution 40
+     block, center = (0,-3.35,0)
+          size (1e+20,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-10.5,-0.37,0)
+          radius 2.625, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-10.5,-0.37,0)
+          radius 2.175, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-10.5,2.61,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-3.5,-0.31,0)
+          radius 2.685, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-3.5,-0.31,0)
+          radius 2.235, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-3.5,2.73,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (3.5,-0.25,0)
+          radius 2.745, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (3.5,-0.25,0)
+          radius 2.295, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (3.5,2.85,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 3 objects not shown)...
+time for set_epsilon = 0.128855 s
+-----------
+MPB solved for frequency_1(1.83417,0,0) = 0.735363 after 10 iters
+MPB solved for frequency_1(1.55466,0,0) = 0.646556 after 7 iters
+MPB solved for frequency_1(1.55237,0,0) = 0.645833 after 5 iters
+MPB solved for frequency_1(1.55237,0,0) = 0.645833 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=650.0)
+Meep progress: 102.48750000000001/650.0 = 15.8% done in 4.0s, 21.4s to go
+on time step 8200 (time=102.5), 0.000487859 s/step
+Meep progress: 206.2125/650.0 = 31.7% done in 8.0s, 17.2s to go
+on time step 16498 (time=206.225), 0.000482049 s/step
+Meep progress: 310.15000000000003/650.0 = 47.7% done in 12.0s, 13.1s to go
+on time step 24813 (time=310.163), 0.000481084 s/step
+Meep progress: 414.1/650.0 = 63.7% done in 16.0s, 9.1s to go
+on time step 33129 (time=414.113), 0.00048101 s/step
+Meep progress: 518.0125/650.0 = 79.7% done in 20.0s, 5.1s to go
+on time step 41442 (time=518.025), 0.000481192 s/step
+Meep progress: 621.9250000000001/650.0 = 95.7% done in 24.0s, 1.1s to go
+on time step 49755 (time=621.938), 0.000481184 s/step
+run 0 finished at t = 650.0 (52000 timesteps)
+  Port 1 (R=2.40 um) peak drop resonance: lambda_1 = 1530.22 nm
+  Port 2 (R=2.46 um) peak drop resonance: lambda_2 = 1558.85 nm
+  Port 3 (R=2.52 um) peak drop resonance: lambda_3 = 1539.25 nm
+  Port 4 (R=2.58 um) peak drop resonance: lambda_4 = 1566.58 nm
+  Running CW full-wave FDTD 1/4 at lambda_1 = 1530.22 nm...
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000487981 s
+Working in 2D dimensions.
+Computational cell is 30 x 12 x 0 with resolution 40
+     block, center = (0,-3.35,0)
+          size (1e+20,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-10.5,-0.37,0)
+          radius 2.625, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-10.5,-0.37,0)
+          radius 2.175, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-10.5,2.61,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-3.5,-0.31,0)
+          radius 2.685, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-3.5,-0.31,0)
+          radius 2.235, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-3.5,2.73,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (3.5,-0.25,0)
+          radius 2.745, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (3.5,-0.25,0)
+          radius 2.295, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (3.5,2.85,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 3 objects not shown)...
+time for set_epsilon = 0.134292 s
+-----------
+MPB solved for frequency_1(1.85594,0,0) = 0.742342 after 10 iters
+MPB solved for frequency_1(1.57892,0,0) = 0.654207 after 7 iters
+MPB solved for frequency_1(1.57668,0,0) = 0.6535 after 5 iters
+MPB solved for frequency_1(1.57668,0,0) = 0.6535 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=260.0)
+Meep progress: 94.7/260.0 = 36.4% done in 4.0s, 7.0s to go
+on time step 7577 (time=94.7125), 0.000528033 s/step
+Meep progress: 194.625/260.0 = 74.9% done in 8.0s, 2.7s to go
+on time step 15573 (time=194.663), 0.0005003 s/step
+run 0 finished at t = 260.0 (20800 timesteps)
+  Running CW full-wave FDTD 2/4 at lambda_2 = 1558.85 nm...
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000533437 s
+Working in 2D dimensions.
+Computational cell is 30 x 12 x 0 with resolution 40
+     block, center = (0,-3.35,0)
+          size (1e+20,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-10.5,-0.37,0)
+          radius 2.625, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-10.5,-0.37,0)
+          radius 2.175, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-10.5,2.61,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-3.5,-0.31,0)
+          radius 2.685, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-3.5,-0.31,0)
+          radius 2.235, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-3.5,2.73,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (3.5,-0.25,0)
+          radius 2.745, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (3.5,-0.25,0)
+          radius 2.295, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (3.5,2.85,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 3 objects not shown)...
+time for set_epsilon = 0.140698 s
+-----------
+MPB solved for frequency_1(1.82186,0,0) = 0.731423 after 10 iters
+MPB solved for frequency_1(1.54093,0,0) = 0.642231 after 7 iters
+MPB solved for frequency_1(1.53861,0,0) = 0.6415 after 5 iters
+MPB solved for frequency_1(1.53861,0,0) = 0.6415 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=260.0)
+Meep progress: 101.4375/260.0 = 39.0% done in 4.0s, 6.3s to go
+on time step 8116 (time=101.45), 0.000492911 s/step
+Meep progress: 203.7125/260.0 = 78.4% done in 8.0s, 2.2s to go
+on time step 16298 (time=203.725), 0.000488913 s/step
+run 0 finished at t = 260.0 (20800 timesteps)
+  Running CW full-wave FDTD 3/4 at lambda_3 = 1539.25 nm...
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.000541133 s
+Working in 2D dimensions.
+Computational cell is 30 x 12 x 0 with resolution 40
+     block, center = (0,-3.35,0)
+          size (1e+20,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-10.5,-0.37,0)
+          radius 2.625, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-10.5,-0.37,0)
+          radius 2.175, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-10.5,2.61,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-3.5,-0.31,0)
+          radius 2.685, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-3.5,-0.31,0)
+          radius 2.235, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-3.5,2.73,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (3.5,-0.25,0)
+          radius 2.745, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (3.5,-0.25,0)
+          radius 2.295, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (3.5,2.85,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 3 objects not shown)...
+time for set_epsilon = 0.140723 s
+-----------
+MPB solved for frequency_1(1.84505,0,0) = 0.738852 after 10 iters
+MPB solved for frequency_1(1.5668,0,0) = 0.650381 after 7 iters
+MPB solved for frequency_1(1.56453,0,0) = 0.649667 after 5 iters
+MPB solved for frequency_1(1.56453,0,0) = 0.649667 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=260.0)
+Meep progress: 102.25/260.0 = 39.3% done in 4.0s, 6.2s to go
+on time step 8181 (time=102.263), 0.00048898 s/step
+Meep progress: 205.525/260.0 = 79.0% done in 8.0s, 2.1s to go
+on time step 16443 (time=205.538), 0.000484159 s/step
+run 0 finished at t = 260.0 (20800 timesteps)
+  Running CW full-wave FDTD 4/4 at lambda_4 = 1566.58 nm...
+-----------
+Initializing structure...
+Splitting into 12 chunks by voxels
+time for choose_chunkdivision = 0.0005295 s
+Working in 2D dimensions.
+Computational cell is 30 x 12 x 0 with resolution 40
+     block, center = (0,-3.35,0)
+          size (1e+20,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-10.5,-0.37,0)
+          radius 2.625, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-10.5,-0.37,0)
+          radius 2.175, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-10.5,2.61,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-3.5,-0.31,0)
+          radius 2.685, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (-3.5,-0.31,0)
+          radius 2.235, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (-3.5,2.73,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (3.5,-0.25,0)
+          radius 2.745, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     cylinder, center = (3.5,-0.25,0)
+          radius 2.295, height 1e+20, axis (0, 0, 1)
+          dielectric constant epsilon diagonal = (2.08514,2.08514,2.08514)
+     block, center = (3.5,2.85,0)
+          size (5.6,0.45,1e+20)
+          axes (1,0,0), (0,1,0), (0,0,1)
+          dielectric constant epsilon diagonal = (8.0656,8.0656,8.0656)
+     ...(+ 3 objects not shown)...
+time for set_epsilon = 0.143924 s
+-----------
+MPB solved for frequency_1(1.81287,0,0) = 0.728545 after 10 iters
+MPB solved for frequency_1(1.53089,0,0) = 0.639071 after 7 iters
+MPB solved for frequency_1(1.52855,0,0) = 0.638333 after 5 iters
+MPB solved for frequency_1(1.52855,0,0) = 0.638333 after 1 iters
+FloatProgress(value=0.0, description='0% done ', max=260.0)
+Meep progress: 103.30000000000001/260.0 = 39.7% done in 4.0s, 6.1s to go
+on time step 8264 (time=103.3), 0.000484032 s/step
+Meep progress: 207.47500000000002/260.0 = 79.8% done in 8.0s, 2.0s to go
+on time step 16598 (time=207.475), 0.000479999 s/step
+run 0 finished at t = 260.0 (20800 timesteps)
+Saved 4-wavelength field routing maps in 66.8 s!
+
+Elapsed run time = 66.8094 s

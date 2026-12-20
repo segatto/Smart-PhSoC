@@ -1,0 +1,47 @@
+{
+  "itu_channels_nm": [
+    1556.555,
+    1555.747,
+    1554.94,
+    1554.134,
+    1553.329,
+    1552.524,
+    1551.721,
+    1550.918,
+    1550.116,
+    1549.315,
+    1548.515,
+    1547.715,
+    1546.917,
+    1546.119,
+    1545.322,
+    1544.526
+  ],
+  "channel_spacing_nm": 0.8,
+  "fsr_nm": 12.8,
+  "jax_calibration_ms": 573.8419508561492,
+  "smart_phsoc_16ch": {
+    "mean_il_db": 3.157783091864675,
+    "max_il_db": 3.690832057139505,
+    "mean_xtalk_db": -33.40034436975668,
+    "worst_xtalk_db": -32.01886033366955
+  },
+  "lumerical_16ch": {
+    "mean_il_db": 3.201116998385495,
+    "max_il_db": 3.757963902550755,
+    "mean_xtalk_db": -33.24825713509415,
+    "worst_xtalk_db": -31.61134634141608
+  },
+  "drc": {
+    "swg_mmi2x2": {
+      "width_violations": 0,
+      "space_violations": 0,
+      "total": 0
+    },
+    "fft_16ch_chip": {
+      "width_violations": 0,
+      "space_violations": 0,
+      "total": 0
+    }
+  }
+}
