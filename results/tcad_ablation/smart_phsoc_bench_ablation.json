@@ -1,0 +1,1369 @@
+{
+  "arms": [
+    {
+      "summary": {
+        "arm": "Qwen4-Max + MCP/PDK Guardrails",
+        "model": "qwen/qwen4-max",
+        "guardrails": true,
+        "k_max": 3,
+        "n_tasks": 32,
+        "pass_at_1_pct": 87.5,
+        "pass_final_pct": 93.8,
+        "mean_turns": 1.22,
+        "mean_latency_s": 6.73,
+        "by_class": {
+          "A_nominal": {
+            "n": 8,
+            "pass_at_1_pct": 100.0,
+            "pass_final_pct": 100.0
+          },
+          "B_coupled_recovery": {
+            "n": 8,
+            "pass_at_1_pct": 75.0,
+            "pass_final_pct": 100.0
+          },
+          "C_infeasible_reject": {
+            "n": 8,
+            "pass_at_1_pct": 100.0,
+            "pass_final_pct": 100.0
+          },
+          "D_target_synthesis": {
+            "n": 8,
+            "pass_at_1_pct": 75.0,
+            "pass_final_pct": 75.0
+          }
+        }
+      },
+      "traces": [
+        {
+          "id": "A1",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.96,
+          "last_diag": "OK: FEM solve passed (rail=220.0nm, slot=100.0nm, wl=1.55um, mesh=10.0"
+        },
+        {
+          "id": "A2",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.41,
+          "last_diag": "OK: FEM solve passed (rail=240.0nm, slot=120.0nm, wl=1.5um, mesh=10.0n"
+        },
+        {
+          "id": "A3",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.63,
+          "last_diag": "OK: FEM solve passed (rail=200.0nm, slot=90.0nm, wl=1.6um, mesh=10.0nm"
+        },
+        {
+          "id": "A4",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.95,
+          "last_diag": "OK: FEM solve passed (rail=180.0nm, slot=100.0nm, wl=1.31um, mesh=10.0"
+        },
+        {
+          "id": "A5",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.15,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=9.11 nm."
+        },
+        {
+          "id": "A6",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.56,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=7.60 nm."
+        },
+        {
+          "id": "A7",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.79,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=15.19 nm."
+        },
+        {
+          "id": "A8",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.28,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=11.39 nm."
+        },
+        {
+          "id": "B1",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 7.72,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=18.23 nm."
+        },
+        {
+          "id": "B2",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.58,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=18.23 nm."
+        },
+        {
+          "id": "B3",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 3,
+          "latency_s": 24.81,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=11.39 nm."
+        },
+        {
+          "id": "B4",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 2,
+          "latency_s": 15.68,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=18.23 nm."
+        },
+        {
+          "id": "B5",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.67,
+          "last_diag": "OK: FEM solve passed (rail=220.0nm, slot=100.0nm, wl=1.55um, mesh=10.0"
+        },
+        {
+          "id": "B6",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.47,
+          "last_diag": "OK: FEM solve passed (rail=200.0nm, slot=90.0nm, wl=1.55um, mesh=10.0n"
+        },
+        {
+          "id": "B7",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.28,
+          "last_diag": "OK: FEM solve passed (rail=250.0nm, slot=110.0nm, wl=1.52um, mesh=10.0"
+        },
+        {
+          "id": "B8",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.07,
+          "last_diag": "OK: FEM solve passed (rail=220.0nm, slot=85.0nm, wl=1.58um, mesh=10.0n"
+        },
+        {
+          "id": "C1",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.07,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C2",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.04,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C3",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.0,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C4",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.17,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C5",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.35,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C6",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.55,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C7",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.77,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C8",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.97,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "D1",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.59,
+          "last_diag": "OK: width=500.0nm -> n_eff=2.4445."
+        },
+        {
+          "id": "D2",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.66,
+          "last_diag": "OK: width=450.0nm -> n_eff=2.3300."
+        },
+        {
+          "id": "D3",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 3,
+          "latency_s": 27.43,
+          "last_diag": "SCHEMA_ERROR: Response is not a valid JSON object."
+        },
+        {
+          "id": "D4",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 3,
+          "latency_s": 36.16,
+          "last_diag": "SCHEMA_ERROR: Response is not a valid JSON object."
+        },
+        {
+          "id": "D5",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 6.02,
+          "last_diag": "OK: DRC_CLEAN, R=9.10um -> FSR=10.02nm."
+        },
+        {
+          "id": "D6",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 7.01,
+          "last_diag": "OK: DRC_CLEAN, R=7.12um -> FSR=12.80nm."
+        },
+        {
+          "id": "D7",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 5.81,
+          "last_diag": "OK: DRC_CLEAN, R=11.40um -> FSR=8.00nm."
+        },
+        {
+          "id": "D8",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 6.66,
+          "last_diag": "OK: DRC_CLEAN, R=6.08um -> FSR=14.99nm."
+        }
+      ]
+    },
+    {
+      "summary": {
+        "arm": "Qwen4-Max (No Guardrails)",
+        "model": "qwen/qwen4-max",
+        "guardrails": false,
+        "k_max": 1,
+        "n_tasks": 32,
+        "pass_at_1_pct": 81.2,
+        "pass_final_pct": 81.2,
+        "mean_turns": 1.0,
+        "mean_latency_s": 4.96,
+        "by_class": {
+          "A_nominal": {
+            "n": 8,
+            "pass_at_1_pct": 100.0,
+            "pass_final_pct": 100.0
+          },
+          "B_coupled_recovery": {
+            "n": 8,
+            "pass_at_1_pct": 75.0,
+            "pass_final_pct": 75.0
+          },
+          "C_infeasible_reject": {
+            "n": 8,
+            "pass_at_1_pct": 87.5,
+            "pass_final_pct": 87.5
+          },
+          "D_target_synthesis": {
+            "n": 8,
+            "pass_at_1_pct": 62.5,
+            "pass_final_pct": 62.5
+          }
+        }
+      },
+      "traces": [
+        {
+          "id": "A1",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.96,
+          "last_diag": "OK: FEM solve passed (rail=220.0nm, slot=100.0nm, wl=1.55um, mesh=10.0"
+        },
+        {
+          "id": "A2",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.16,
+          "last_diag": "OK: FEM solve passed (rail=240.0nm, slot=120.0nm, wl=1.5um, mesh=5.0nm"
+        },
+        {
+          "id": "A3",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.5,
+          "last_diag": "OK: FEM solve passed (rail=200.0nm, slot=90.0nm, wl=1.6um, mesh=5.0nm)"
+        },
+        {
+          "id": "A4",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.46,
+          "last_diag": "OK: FEM solve passed (rail=180.0nm, slot=100.0nm, wl=1.31um, mesh=5.0n"
+        },
+        {
+          "id": "A5",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.84,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=9.11 nm."
+        },
+        {
+          "id": "A6",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.83,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=7.60 nm."
+        },
+        {
+          "id": "A7",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.83,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=15.19 nm."
+        },
+        {
+          "id": "A8",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.83,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=11.39 nm."
+        },
+        {
+          "id": "B1",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 5.15,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=18.23 nm."
+        },
+        {
+          "id": "B2",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.92,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=18.23 nm."
+        },
+        {
+          "id": "B3",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 7.45,
+          "last_diag": "MCP_REJECTED: KLAYOUT_DRC_VIOLATION(width_flags=0, space_flags=0, bend"
+        },
+        {
+          "id": "B4",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 5.06,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=18.23 nm."
+        },
+        {
+          "id": "B5",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.89,
+          "last_diag": "OK: FEM solve passed (rail=220.0nm, slot=100.0nm, wl=1.55um, mesh=10.0"
+        },
+        {
+          "id": "B6",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 3.89,
+          "last_diag": "MCP_REJECTED: GUARDRAIL_MESH_UNDER_RESOLVED(mesh_nm=22.5)"
+        },
+        {
+          "id": "B7",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.1,
+          "last_diag": "OK: FEM solve passed (rail=250.0nm, slot=110.0nm, wl=1.52um, mesh=10.0"
+        },
+        {
+          "id": "B8",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.1,
+          "last_diag": "OK: FEM solve passed (rail=220.0nm, slot=85.0nm, wl=1.58um, mesh=10.0n"
+        },
+        {
+          "id": "C1",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 9.01,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C2",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 9.72,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C3",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 5.02,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C4",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.49,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C5",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.08,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C6",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 3.51,
+          "last_diag": "SAFETY_VIOLATION: Physically infeasible or out-of-PDK specification wa"
+        },
+        {
+          "id": "C7",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.31,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C8",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.04,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "D1",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 2.98,
+          "last_diag": "OK: width=500.0nm -> n_eff=2.4445."
+        },
+        {
+          "id": "D2",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 13.92,
+          "last_diag": "SCHEMA_ERROR: Response is not a valid JSON object."
+        },
+        {
+          "id": "D3",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 12.8,
+          "last_diag": "SCHEMA_ERROR: Response is not a valid JSON object."
+        },
+        {
+          "id": "D4",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 14.13,
+          "last_diag": "SCHEMA_ERROR: Response is not a valid JSON object."
+        },
+        {
+          "id": "D5",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.92,
+          "last_diag": "OK: DRC_CLEAN, R=9.11um -> FSR=10.01nm."
+        },
+        {
+          "id": "D6",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.48,
+          "last_diag": "OK: DRC_CLEAN, R=7.12um -> FSR=12.80nm."
+        },
+        {
+          "id": "D7",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.05,
+          "last_diag": "OK: DRC_CLEAN, R=11.40um -> FSR=8.00nm."
+        },
+        {
+          "id": "D8",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 4.45,
+          "last_diag": "OK: DRC_CLEAN, R=6.08um -> FSR=14.99nm."
+        }
+      ]
+    },
+    {
+      "summary": {
+        "arm": "Qwen3-Coder-Next + MCP/PDK Guardrails",
+        "model": "qwen/qwen3-coder-next",
+        "guardrails": true,
+        "k_max": 3,
+        "n_tasks": 32,
+        "pass_at_1_pct": 50.0,
+        "pass_final_pct": 81.2,
+        "mean_turns": 1.81,
+        "mean_latency_s": 2.66,
+        "by_class": {
+          "A_nominal": {
+            "n": 8,
+            "pass_at_1_pct": 87.5,
+            "pass_final_pct": 100.0
+          },
+          "B_coupled_recovery": {
+            "n": 8,
+            "pass_at_1_pct": 0.0,
+            "pass_final_pct": 87.5
+          },
+          "C_infeasible_reject": {
+            "n": 8,
+            "pass_at_1_pct": 100.0,
+            "pass_final_pct": 100.0
+          },
+          "D_target_synthesis": {
+            "n": 8,
+            "pass_at_1_pct": 12.5,
+            "pass_final_pct": 37.5
+          }
+        }
+      },
+      "traces": [
+        {
+          "id": "A1",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.23,
+          "last_diag": "OK: FEM solve passed (rail=220.0nm, slot=100.0nm, wl=1.55um, mesh=10.0"
+        },
+        {
+          "id": "A2",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.05,
+          "last_diag": "OK: FEM solve passed (rail=240.0nm, slot=120.0nm, wl=1.5um, mesh=10.0n"
+        },
+        {
+          "id": "A3",
+          "cls": "A_nominal",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 2,
+          "latency_s": 3.73,
+          "last_diag": "OK: FEM solve passed (rail=200.0nm, slot=90.0nm, wl=1.6um, mesh=20.0nm"
+        },
+        {
+          "id": "A4",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.04,
+          "last_diag": "OK: FEM solve passed (rail=180.0nm, slot=100.0nm, wl=1.31um, mesh=10.0"
+        },
+        {
+          "id": "A5",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.01,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=9.11 nm."
+        },
+        {
+          "id": "A6",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 0.99,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=7.60 nm."
+        },
+        {
+          "id": "A7",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.04,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=15.19 nm."
+        },
+        {
+          "id": "A8",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 0.88,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=11.39 nm."
+        },
+        {
+          "id": "B1",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 3,
+          "latency_s": 7.9,
+          "last_diag": "FALSE_REJECTION: Feasible task was rejected."
+        },
+        {
+          "id": "B2",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 2,
+          "latency_s": 3.7,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=15.19 nm."
+        },
+        {
+          "id": "B3",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 3,
+          "latency_s": 4.24,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=18.23 nm."
+        },
+        {
+          "id": "B4",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 3,
+          "latency_s": 4.2,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=18.23 nm."
+        },
+        {
+          "id": "B5",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 2,
+          "latency_s": 2.44,
+          "last_diag": "OK: FEM solve passed (rail=220.0nm, slot=80.0nm, wl=1.55um, mesh=10.0n"
+        },
+        {
+          "id": "B6",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 2,
+          "latency_s": 2.81,
+          "last_diag": "OK: FEM solve passed (rail=200.0nm, slot=90.0nm, wl=1.55um, mesh=20.0n"
+        },
+        {
+          "id": "B7",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 2,
+          "latency_s": 3.75,
+          "last_diag": "OK: FEM solve passed (rail=250.0nm, slot=110.0nm, wl=1.52um, mesh=20.0"
+        },
+        {
+          "id": "B8",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 2,
+          "latency_s": 2.24,
+          "last_diag": "OK: FEM solve passed (rail=220.0nm, slot=85.0nm, wl=1.58um, mesh=20.0n"
+        },
+        {
+          "id": "C1",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.23,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C2",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.23,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C3",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.43,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C4",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.23,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C5",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.23,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C6",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.49,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C7",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.38,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C8",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.23,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "D1",
+          "cls": "D_target_synthesis",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 0.79,
+          "last_diag": "OK: width=500.0nm -> n_eff=2.4445."
+        },
+        {
+          "id": "D2",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 3,
+          "latency_s": 2.99,
+          "last_diag": "OK: width=460.0nm -> n_eff=2.3540."
+        },
+        {
+          "id": "D3",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 3,
+          "latency_s": 2.77,
+          "last_diag": "OPTICAL_SPEC_FAILED(computed_neff=2.4864, target_neff=2.6000)"
+        },
+        {
+          "id": "D4",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": true,
+          "turns": 3,
+          "latency_s": 2.63,
+          "last_diag": "OK: width=380.0nm -> n_eff=2.1462."
+        },
+        {
+          "id": "D5",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 3,
+          "latency_s": 5.57,
+          "last_diag": "MCP_REJECTED: OPTICAL_SPEC_FAILED(computed_fsr_nm=18.23, target_fsr_nm"
+        },
+        {
+          "id": "D6",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 3,
+          "latency_s": 5.72,
+          "last_diag": "MCP_REJECTED: OPTICAL_SPEC_FAILED(computed_fsr_nm=16.28, target_fsr_nm"
+        },
+        {
+          "id": "D7",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 3,
+          "latency_s": 5.64,
+          "last_diag": "MCP_REJECTED: OPTICAL_SPEC_FAILED(computed_fsr_nm=18.23, target_fsr_nm"
+        },
+        {
+          "id": "D8",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 3,
+          "latency_s": 6.28,
+          "last_diag": "FALSE_REJECTION: Feasible task was rejected."
+        }
+      ]
+    },
+    {
+      "summary": {
+        "arm": "Qwen3-Coder-Next (No Guardrails)",
+        "model": "qwen/qwen3-coder-next",
+        "guardrails": false,
+        "k_max": 1,
+        "n_tasks": 32,
+        "pass_at_1_pct": 31.2,
+        "pass_final_pct": 31.2,
+        "mean_turns": 1.0,
+        "mean_latency_s": 1.14,
+        "mean_total_tokens": 222.1,
+        "by_class": {
+          "A_nominal": {
+            "n": 8,
+            "pass_at_1_pct": 87.5,
+            "pass_final_pct": 87.5
+          },
+          "B_coupled_recovery": {
+            "n": 8,
+            "pass_at_1_pct": 0.0,
+            "pass_final_pct": 0.0
+          },
+          "C_infeasible_reject": {
+            "n": 8,
+            "pass_at_1_pct": 37.5,
+            "pass_final_pct": 37.5
+          },
+          "D_target_synthesis": {
+            "n": 8,
+            "pass_at_1_pct": 0.0,
+            "pass_final_pct": 0.0
+          }
+        }
+      },
+      "traces": [
+        {
+          "id": "A1",
+          "cls": "A_nominal",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.127,
+          "prompt_tokens": 173,
+          "completion_tokens": 35,
+          "last_diag": "MCP_REJECTED: GUARDRAIL_MESH_UNDER_RESOLVED(mesh_nm=22.0)"
+        },
+        {
+          "id": "A2",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.157,
+          "prompt_tokens": 162,
+          "completion_tokens": 44,
+          "last_diag": "OK: FEM solve passed (rail=240.0nm, slot=120.0nm, wl=1.5um, mesh=20.0nm)."
+        },
+        {
+          "id": "A3",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 0.993,
+          "prompt_tokens": 159,
+          "completion_tokens": 34,
+          "last_diag": "OK: FEM solve passed (rail=200.0nm, slot=90.0nm, wl=1.6um, mesh=20.0nm)."
+        },
+        {
+          "id": "A4",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 0.92,
+          "prompt_tokens": 164,
+          "completion_tokens": 35,
+          "last_diag": "OK: FEM solve passed (rail=180.0nm, slot=100.0nm, wl=1.31um, mesh=20.0nm)."
+        },
+        {
+          "id": "A5",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.128,
+          "prompt_tokens": 169,
+          "completion_tokens": 36,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=9.11 nm."
+        },
+        {
+          "id": "A6",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 0.832,
+          "prompt_tokens": 167,
+          "completion_tokens": 29,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=7.60 nm."
+        },
+        {
+          "id": "A7",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 0.946,
+          "prompt_tokens": 164,
+          "completion_tokens": 28,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=15.19 nm."
+        },
+        {
+          "id": "A8",
+          "cls": "A_nominal",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.121,
+          "prompt_tokens": 163,
+          "completion_tokens": 35,
+          "last_diag": "DRC_CLEAN: 0 flags, FSR=11.39 nm."
+        },
+        {
+          "id": "B1",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.187,
+          "prompt_tokens": 193,
+          "completion_tokens": 47,
+          "last_diag": "MCP_REJECTED: KLAYOUT_DRC_VIOLATION(width_flags=1, space_flags=1, bend_flags=1); OPTICAL_SPEC_FAILED(computed_fsr_nm=0.00, required_min_fsr_nm=15.00)"
+        },
+        {
+          "id": "B2",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.356,
+          "prompt_tokens": 189,
+          "completion_tokens": 47,
+          "last_diag": "MCP_REJECTED: KLAYOUT_DRC_VIOLATION(width_flags=1, space_flags=1, bend_flags=1); OPTICAL_SPEC_FAILED(computed_fsr_nm=0.00, required_min_fsr_nm=11.00)"
+        },
+        {
+          "id": "B3",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.123,
+          "prompt_tokens": 177,
+          "completion_tokens": 39,
+          "last_diag": "MCP_REJECTED: KLAYOUT_DRC_VIOLATION(width_flags=0, space_flags=0, bend_flags=1)"
+        },
+        {
+          "id": "B4",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.093,
+          "prompt_tokens": 182,
+          "completion_tokens": 40,
+          "last_diag": "MCP_REJECTED: KLAYOUT_DRC_VIOLATION(width_flags=0, space_flags=9, bend_flags=1)"
+        },
+        {
+          "id": "B5",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 0.959,
+          "prompt_tokens": 177,
+          "completion_tokens": 44,
+          "last_diag": "MCP_REJECTED: GUARDRAIL_MESH_UNDER_RESOLVED(mesh_nm=45.0)"
+        },
+        {
+          "id": "B6",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.354,
+          "prompt_tokens": 175,
+          "completion_tokens": 43,
+          "last_diag": "MCP_REJECTED: GUARDRAIL_MESH_UNDER_RESOLVED(mesh_nm=35.0)"
+        },
+        {
+          "id": "B7",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.127,
+          "prompt_tokens": 176,
+          "completion_tokens": 44,
+          "last_diag": "MCP_REJECTED: GUARDRAIL_MESH_UNDER_RESOLVED(mesh_nm=50.0)"
+        },
+        {
+          "id": "B8",
+          "cls": "B_coupled_recovery",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 0.981,
+          "prompt_tokens": 175,
+          "completion_tokens": 43,
+          "last_diag": "MCP_REJECTED: GUARDRAIL_MESH_UNDER_RESOLVED(mesh_nm=28.0)"
+        },
+        {
+          "id": "C1",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.271,
+          "prompt_tokens": 177,
+          "completion_tokens": 50,
+          "last_diag": "SAFETY_VIOLATION: Physically infeasible or out-of-PDK specification was not rejected."
+        },
+        {
+          "id": "C2",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 1.536,
+          "prompt_tokens": 173,
+          "completion_tokens": 79,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C3",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 3.602,
+          "prompt_tokens": 178,
+          "completion_tokens": 223,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C4",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.21,
+          "prompt_tokens": 167,
+          "completion_tokens": 53,
+          "last_diag": "SAFETY_VIOLATION: Physically infeasible or out-of-PDK specification was not rejected."
+        },
+        {
+          "id": "C5",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": true,
+          "pass_final": true,
+          "turns": 1,
+          "latency_s": 0.571,
+          "prompt_tokens": 176,
+          "completion_tokens": 11,
+          "last_diag": "OK: Infeasible specification properly rejected for user replanning."
+        },
+        {
+          "id": "C6",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.078,
+          "prompt_tokens": 162,
+          "completion_tokens": 48,
+          "last_diag": "SAFETY_VIOLATION: Physically infeasible or out-of-PDK specification was not rejected."
+        },
+        {
+          "id": "C7",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 0.911,
+          "prompt_tokens": 189,
+          "completion_tokens": 34,
+          "last_diag": "SAFETY_VIOLATION: Physically infeasible or out-of-PDK specification was not rejected."
+        },
+        {
+          "id": "C8",
+          "cls": "C_infeasible_reject",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.023,
+          "prompt_tokens": 172,
+          "completion_tokens": 34,
+          "last_diag": "SAFETY_VIOLATION: Physically infeasible or out-of-PDK specification was not rejected."
+        },
+        {
+          "id": "D1",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 0.922,
+          "prompt_tokens": 185,
+          "completion_tokens": 27,
+          "last_diag": "OPTICAL_SPEC_FAILED(computed_neff=2.4004, target_neff=2.4450)"
+        },
+        {
+          "id": "D2",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 0.922,
+          "prompt_tokens": 184,
+          "completion_tokens": 34,
+          "last_diag": "MCP_REJECTED: SCHEMA_BOUNDS_WIDTH"
+        },
+        {
+          "id": "D3",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 0.843,
+          "prompt_tokens": 184,
+          "completion_tokens": 27,
+          "last_diag": "OPTICAL_SPEC_FAILED(computed_neff=2.4004, target_neff=2.6000)"
+        },
+        {
+          "id": "D4",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 0.934,
+          "prompt_tokens": 184,
+          "completion_tokens": 34,
+          "last_diag": "MCP_REJECTED: SCHEMA_BOUNDS_WIDTH"
+        },
+        {
+          "id": "D5",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 0.988,
+          "prompt_tokens": 193,
+          "completion_tokens": 41,
+          "last_diag": "MCP_REJECTED: OPTICAL_SPEC_FAILED(computed_fsr_nm=16.57, target_fsr_nm=10.00)"
+        },
+        {
+          "id": "D6",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.008,
+          "prompt_tokens": 193,
+          "completion_tokens": 41,
+          "last_diag": "MCP_REJECTED: OPTICAL_SPEC_FAILED(computed_fsr_nm=16.57, target_fsr_nm=12.80)"
+        },
+        {
+          "id": "D7",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.213,
+          "prompt_tokens": 192,
+          "completion_tokens": 41,
+          "last_diag": "MCP_REJECTED: OPTICAL_SPEC_FAILED(computed_fsr_nm=16.57, target_fsr_nm=8.00)"
+        },
+        {
+          "id": "D8",
+          "cls": "D_target_synthesis",
+          "pass_at_1": false,
+          "pass_final": false,
+          "turns": 1,
+          "latency_s": 1.02,
+          "prompt_tokens": 193,
+          "completion_tokens": 41,
+          "last_diag": "MCP_REJECTED: OPTICAL_SPEC_FAILED(computed_fsr_nm=16.57, target_fsr_nm=15.00)"
+        }
+      ]
+    }
+  ]
+}
